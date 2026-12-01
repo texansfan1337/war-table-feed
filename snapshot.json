@@ -1,1188 +1,1217 @@
 {
-  "schema": 1,
-  "generated": "2026-11-24T05:19:31+00:00",
-  "warTableUrl": "https://texansfan1337.github.io/war-table-feed/",
-  "calendar": {
-    "label": "29 Kythorn 1487 DR",
-    "year": 1487,
-    "month": "Kythorn",
-    "day": 29,
-    "fest": null,
-    "nextSession": 32
+ "schema": 1,
+ "generated": "2026-12-01T05:08:44Z",
+ "warTableUrl": "https://texansfan1337.github.io/war-table-feed/",
+ "calendar": {
+  "label": "29 Kythorn 1487 DR (night)",
+  "year": 1487,
+  "month": "Kythorn",
+  "day": 29,
+  "fest": null,
+  "nextSession": 33
+ },
+ "regions": {
+  "longsaddle": "Longsaddle & Griffon's Nest",
+  "neverwinter": "Neverwinter",
+  "baldurs-gate": "Baldur's Gate & the Freelands",
+  "moonshae": "The Moonshae Isles",
+  "cormyr": "Cormyr & Suzail",
+  "stormhorns": "The Stormhorn Mountains",
+  "starmantle": "Starmantle & the Dragon Coast",
+  "anauroch": "Anauroch & Shade"
+ },
+ "characters": [
+  {
+   "id": "carver",
+   "name": "Carver",
+   "cls": "Artificer · Battle Smith"
   },
-  "regions": {
-    "longsaddle": "Longsaddle & Griffon's Nest",
-    "neverwinter": "Neverwinter",
-    "baldurs-gate": "Baldur's Gate & the Freelands",
-    "moonshae": "The Moonshae Isles",
-    "cormyr": "Cormyr & Suzail",
-    "stormhorns": "The Stormhorn Mountains",
-    "starmantle": "Starmantle & the Dragon Coast",
-    "anauroch": "Anauroch & Shade"
+  {
+   "id": "jasper",
+   "name": "Jasper Flint",
+   "cls": "Sorcerer · Wild Magic"
   },
-  "characters": [
-    {
-      "id": "carver",
-      "name": "Carver",
-      "cls": "Artificer · Battle Smith"
-    },
-    {
-      "id": "jasper",
-      "name": "Jasper Flint",
-      "cls": "Sorcerer · Wild Magic"
-    },
-    {
-      "id": "hans",
-      "name": "Hans Ashvain",
-      "cls": "Bard · College of Whispers"
-    },
-    {
-      "id": "gustav",
-      "name": "Gustav Ashvain",
-      "cls": "Cleric of Bast"
-    },
-    {
-      "id": "varsen",
-      "name": "Varsen Gleamhammer",
-      "cls": "Barbarian"
-    },
-    {
-      "id": "onotaro",
-      "name": "Onotaro",
-      "cls": "Giff · ranged specialist"
-    }
-  ],
-  "factions": [
-    {
-      "id": "emberwatch",
-      "name": "The Emberwatch",
-      "blurb": "The secret order the party is Emberbound to."
-    },
-    {
-      "id": "miners-guild",
-      "name": "The Miners' Guild",
-      "blurb": "Longsaddle's guild, headed by Tarn Suldaver."
-    },
-    {
-      "id": "flaming-fist",
-      "name": "The Flaming Fist",
-      "blurb": "Baldur's Gate's mercenary city guard."
-    },
-    {
-      "id": "pale-lodge",
-      "name": "The Pale Lodge",
-      "blurb": "Hunters of false gods. Blue tabard, gold circle."
-    },
-    {
-      "id": "house-vaelcrest",
-      "name": "House Vaelcrest",
-      "blurb": "Lord Edrion's house, holding Neverwinter against the Crown."
-    },
-    {
-      "id": "house-crimson",
-      "name": "House Crimson",
-      "blurb": "Creed's house and the party's original patrons."
-    }
-  ],
-  "quests": [
-    {
-      "id": "collegium-lecture",
-      "title": "A Lecture at the Collegium",
-      "category": "personal",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "Headmaster Gambling, Vaelcrest Collegium",
-      "owners": [
-        "carver"
-      ],
-      "factions": [],
-      "stakes": "The Headmaster asked Carver to give his students a guest lecture.",
-      "lead": "Agreed, for after the blockade breaks. The Headmaster will find Carver at the Rail.",
-      "lastSession": 29
-    },
-    {
-      "id": "castle-never",
-      "title": "Audience at Castle Never",
-      "category": "faction",
-      "status": "resolved",
-      "region": "neverwinter",
-      "giver": "Lord Edrion Vaelcrest, by Advocate Ineth Ravelle",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-vaelcrest"
-      ],
-      "stakes": "Lord Edrion wants to meet the party about the raw face at Griffon's Nest. Ravelle's written promises are pending: property, a liquor licence, unlimited Magistone with sharing, Carver's rights, intel for Varsen. Handout: The Summons to Neverwinter.",
-      "lead": "Met Lord Edrion at Castle Never, 25 Kythorn. The party will work with Neverwinter as allies, not under its command. The twins' property has been delivered; the other promises have not yet been discussed.",
-      "lastSession": 28
-    },
-    {
-      "id": "cass-research",
-      "title": "Cass Stormrider's Research",
-      "category": "request",
-      "status": "active",
-      "region": "longsaddle",
-      "giver": "Cass Stormrider",
-      "owners": [
-        "jasper",
-        "carver"
-      ],
-      "factions": [],
-      "stakes": "Cass is testing coloured Magistone, including green, on living things.",
-      "lead": "Open question: does use on living things change the stone?",
-      "lastSession": 26
-    },
-    {
-      "id": "creeds-ask",
-      "title": "Creed's Ask",
-      "category": "request",
-      "status": "dormant",
-      "region": "",
-      "giver": "Creed Crimson",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Creed asked the party to end the compulsion.",
-      "lead": "Creed left with Kael.",
-      "lastSession": 18
-    },
-    {
-      "id": "kolvar",
-      "title": "Dren Kolvar",
-      "category": "side",
-      "status": "active",
-      "region": "baldurs-gate",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Bounty hunter holding a warrant on the whole party: 250 gp each, 1,000 gp for either twin.",
-      "lead": "Bounties have tripled. He may still be tracking the party.",
-      "lastSession": 22
-    },
-    {
-      "id": "brightfire",
-      "title": "Echoes of Brightfire",
-      "category": "request",
-      "status": "resolved",
-      "region": "cormyr",
-      "giver": "Creed Crimson",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Find out what happened to Creed's mother, Corinne, in the sealed Brightfire Institute.",
-      "lead": "Vault opened; Corinne's fate learned. Vaross is alive. Carver received a Pale Lodge coin.",
-      "lastSession": 9
-    },
-    {
-      "id": "emberance",
-      "title": "Emberance",
-      "category": "faction",
-      "status": "resolved",
-      "region": "",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "emberwatch"
-      ],
-      "stakes": "",
-      "lead": "Completed.",
-      "lastSession": 13
-    },
-    {
-      "id": "gull-rock",
-      "title": "Gull Rock",
-      "category": "request",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "Lord Fennick Daunt",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Daunt inherited Gull Rock from his great-aunt, Lady Odile Daunt. The harbor court condemned it last year, and the city still taxes it quarterly. Per Daunt: creatures attack anyone trying to remove them, there are mists, and dockworkers hear screams. Locals call it the Grey Maiden of Gull Rock. Reward: the island for 1 gp once it is certified safe.",
-      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days.",
-      "lastSession": 31
-    },
-    {
-      "id": "hans-amplifier",
-      "title": "Hans's Amplifier",
-      "category": "personal",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "hans",
-        "carver"
-      ],
-      "factions": [],
-      "stakes": "Carver builds an amplifier for Hans.",
-      "lead": "Finished.",
-      "lastSession": 26
-    },
-    {
-      "id": "f6-manifests",
-      "title": "Hold for Onward: Facility 6",
-      "category": "main",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Darion & Vasse ships Longsaddle's stone to an unnamed destination. Harwick named Facility 6 and said Althin Vaross is likely running research there.",
-      "lead": "Manifests at Lisbeth Crane's factor office read 'hold for onward — F6'. The party believes Harwick meant the mountains of Moray.",
-      "lastSession": 26
-    },
-    {
-      "id": "lisbeth",
-      "title": "Lisbeth's Two Days",
-      "category": "side",
-      "status": "resolved",
-      "region": "neverwinter",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Lisbeth Crane is staying two days at her sister's.",
-      "lead": "27 Kythorn: collected from the East Gate holding cell. Working at The Flaunty Flagon.",
-      "lastSession": 29
-    },
-    {
-      "id": "onotaro-hat",
-      "title": "Onotaro's Hat",
-      "category": "personal",
-      "status": "resolved",
-      "region": "baldurs-gate",
-      "giver": "",
-      "owners": [
-        "onotaro"
-      ],
-      "factions": [],
-      "stakes": "Win a hat from the Vestarian Daughters.",
-      "lead": "Won.",
-      "lastSession": 17
-    },
-    {
-      "id": "castle-shadow",
-      "title": "Operation Castle Shadow",
-      "category": "main",
-      "status": "resolved",
-      "region": "cormyr",
-      "giver": "Prince Theodric Obarskyr",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Take the Dawngate District and get beneath the palace.",
-      "lead": "General Althorn defeated at Dawngate. Party entered under the palace through the north storm culvert.",
-      "lastSession": 5
-    },
-    {
-      "id": "enduring-flesh",
-      "title": "Operation Enduring Flesh",
-      "category": "main",
-      "status": "resolved",
-      "region": "cormyr",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Find out what the Crown ran beneath the Lower City grain mill.",
-      "lead": "Facility 9 cleared and sealed. Ashvain Concordance recovered. Seraph woke.",
-      "lastSession": 12
-    },
-    {
-      "id": "gatefall",
-      "title": "Operation Gatefall",
-      "category": "main",
-      "status": "resolved",
-      "region": "cormyr",
-      "giver": "Lord Gaius Crimson",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Open Suzail's western gate before dawn.",
-      "lead": "Captured Crimson soldiers freed and armed. Radiant Frame destroyed. Commander Holst defeated. Western gate opened.",
-      "lastSession": 3
-    },
-    {
-      "id": "high-tower",
-      "title": "Operation High Tower",
-      "category": "main",
-      "status": "resolved",
-      "region": "cormyr",
-      "giver": "Prince Theodric Obarskyr",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Clear the Moon Tower and take the throne room.",
-      "lead": "Tower cleared, prisoner freed, throne room taken. The Cormyrian Civil War ended.",
-      "lastSession": 6
-    },
-    {
-      "id": "owlbear-feathers",
-      "title": "Owlbear Feathers",
-      "category": "request",
-      "status": "rumored",
-      "region": "neverwinter",
-      "giver": "Archmaester Sulfuras Honnold, Circle of the Arcane Eye",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Posted request for feathers from a specific group of owlbears in the Neverwinter Wood.",
-      "lead": "Ask for Honnold at the Circle of the Arcane Eye.",
-      "lastSession": 28
-    },
-    {
-      "id": "pit-or-purse",
-      "title": "Pit or Purse",
-      "category": "personal",
-      "status": "resolved",
-      "region": "neverwinter",
-      "giver": "Bracken Tull, for Lady Vessa Marrowmont",
-      "owners": [
-        "varsen"
-      ],
-      "factions": [],
-      "stakes": "Contract signed 26 Kythorn: win three fights at the Gullet and the 700-crown Gleamhammer debt is cleared, plus 10% of the take above the first 700 gp. Yield (weapon down, both hands up) or die and the debt becomes three open-ended tasks for Marrowmont. Per Edrion: the paper is legitimate. Per Tull: a good show earns what they know about Varsen's sisters.",
-      "lead": "26 Kythorn: won fight 3 (a froghemoth). Brass Oakum burned the debt paper in the arena. Party's share of the take: 154 gp.",
-      "lastSession": 29
-    },
-    {
-      "id": "salt-fire",
-      "title": "Salt Fire",
-      "category": "faction",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "A Pale Lodge Herald at the Horologe",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "pale-lodge"
-      ],
-      "stakes": "Per the Lodge, false-god blight has settled on Neverwinter. Salt Fire reveals and tracks it. Use it in unusual places and report back.",
-      "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending).",
-      "lastSession": 29
-    },
-    {
-      "id": "seraph",
-      "title": "Seraph",
-      "category": "main",
-      "status": "dormant",
-      "region": "cormyr",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Seraph woke in Facility 9. Handout: Project: Seraph – Player Facing.",
-      "lead": "Per Harwick: charged from a relic holding a piece of Bast, killed most of the room at its trials, may still be beneath Suzail. Per Virel: an \"abomination\"; that it spared the party is rare, but some false gods have been reported to act without malice.",
-      "lastSession": 31
-    },
-    {
-      "id": "griffons-nest",
-      "title": "Taking Griffon's Nest",
-      "category": "faction",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-vaelcrest"
-      ],
-      "stakes": "Take Griffon's Nest from Darion & Vasse.",
-      "lead": "Nest taken by midnight.",
-      "lastSession": 25
-    },
-    {
-      "id": "banquet",
-      "title": "The Banquet",
-      "category": "main",
-      "status": "resolved",
-      "region": "cormyr",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Escape Suzail after the Banquet Betrayal.",
-      "lead": "Escaped.",
-      "lastSession": 12
-    },
-    {
-      "id": "bloodtithe",
-      "title": "The Bloodtithe",
-      "category": "personal",
-      "status": "resolved",
-      "region": "",
-      "giver": "",
-      "owners": [
-        "varsen"
-      ],
-      "factions": [],
-      "stakes": "A weapon commissioned for Varsen.",
-      "lead": "Bloodtithe forged for Varsen.",
-      "lastSession": 15
-    },
-    {
-      "id": "cobalt-covenant",
-      "title": "The Cobalt Covenant",
-      "category": "request",
-      "status": "rumored",
-      "region": "cormyr",
-      "giver": "Hans's Promenade contact",
-      "owners": [
-        "hans"
-      ],
-      "factions": [],
-      "stakes": "A rumored kobold conspiracy in Suzail's undercity.",
-      "lead": "Meeting set for the eastern wharf on the 29th. Nobody went; the date has passed.",
-      "lastSession": 10
-    },
-    {
-      "id": "covenant-dusk",
-      "title": "The Covenant of Dusk",
-      "category": "main",
-      "status": "active",
-      "region": "",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Five cultists in the cave below Secumber stabbed themselves to feed a statue, releasing the Unlit. The party destroyed it and kept the green mote it left. Handout: The Quiet Codex — The First Verse (Of Noise).",
-      "lead": "The lead cultist's pamphlet ends: 'The world will not end. It will exhale.' A sixth man had the Covenant's mark behind his left ear and the first chapter of a credo. The green mote was shown to a Pale Lodge Herald, 25 Kythorn (see Salt Fire). Per Virel, 27 Kythorn: the mote is true Titan essence. In the Aetherfold the Covenant operates as the Silicant Council. Varric Morvain has lived thousands of years, worships the Pale Regent, and is the greatest threat on this plane. Mass gatherings of faith can raise a Titan echo or open a rift to the Aetherfold. Crimson Magistone does not occur naturally; it is corrupted green \"life stone\".",
-      "lastSession": 29
-    },
-    {
-      "id": "harwick",
-      "title": "The Doctor Will See You Now",
-      "category": "side",
-      "status": "resolved",
-      "region": "baldurs-gate",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Dr. Pell Harwick, a Facility 9 surgeon, was free in Baldur's Gate.",
-      "lead": "Found, interrogated and killed.",
-      "lastSession": 23
-    },
-    {
-      "id": "flaunty-flagon",
-      "title": "The Flaunty Flagon",
-      "category": "personal",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "Osric Tolliver, Office of Deeds and Conveyance",
-      "owners": [
-        "hans",
-        "gustav"
-      ],
-      "factions": [],
-      "stakes": "The twins own the former Marrowgate Salon on Blacklake and plan to open a tavern and inn. Per Osric Tolliver: seven owners in nine years, 'a room that never feels empty', furnishings stay put.",
-      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested.",
-      "lastSession": 31
-    },
-    {
-      "id": "crag-frame",
-      "title": "The Frame under the Crag",
-      "category": "personal",
-      "status": "active",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "carver"
-      ],
-      "factions": [],
-      "stakes": "Carver has claimed the Radiant Frame in Griffon's Nest.",
-      "lead": "Left under the Crag with instructions for moving it to the surface.",
-      "lastSession": 26
-    },
-    {
-      "id": "good-neighbor",
-      "title": "The Good Neighbor",
-      "category": "main",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Varsen and Onotaro each carry a Good Neighbor coin, given with talk of gatherings and teachings in the Moonshaes.",
-      "lead": "Per Virel: the coin's sun lines up with House Morvain's seal (a rising sun ringed by a thousand hands) on a City of Shade document. He warns that large gatherings of faith can be misused.",
-      "lastSession": 29
-    },
-    {
-      "id": "green-harvest",
-      "title": "The Green Harvest",
-      "category": "side",
-      "status": "resolved",
-      "region": "",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Investigate the problem with Secumber's harvest.",
-      "lead": "Secumber's stone returned to Hessa.",
-      "lastSession": 21
-    },
-    {
-      "id": "pursuant",
-      "title": "The Grenholm Contract",
-      "category": "faction",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "The Pale Lodge",
-      "owners": [
-        "party",
-        "carver"
-      ],
-      "factions": [
-        "pale-lodge"
-      ],
-      "stakes": "Find the Pale Lodge's missing Pursuant near Norfinn Lake. Payment: one question, one true answer.",
-      "lead": "Per Virel, 27 Kythorn: the Lodge adherent is missing on Norland; villagers report effigies washing ashore and a god they don't know. Per Virel, the effigies are for the Pale Regent. On completion, Carver is introduced to a soul-splitting teacher.",
-      "lastSession": 29
-    },
-    {
-      "id": "griffon-tithe",
-      "title": "The Griffon Tithe",
-      "category": "faction",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "miners-guild"
-      ],
-      "stakes": "Find who poisoned the griffons' tithe.",
-      "lead": "Traced to the meat store with Cass's bloodhound.",
-      "lastSession": 26
-    },
-    {
-      "id": "harpells",
-      "title": "The Harpells' Ledgers",
-      "category": "side",
-      "status": "rumored",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Someone in Longsaddle is reporting on the town to the Crown.",
-      "lead": "",
-      "lastSession": 21
-    },
-    {
-      "id": "heralds-maker",
-      "title": "The Heralds' Maker",
-      "category": "personal",
-      "status": "active",
-      "region": "",
-      "giver": "Huntmaster Virel",
-      "owners": [
-        "carver"
-      ],
-      "factions": [
-        "pale-lodge"
-      ],
-      "stakes": "Carver asked for the Lodge's promised Herald-making. Per Virel: Huntmaster Krayt of the East made the Heralds and would teach loyal Lodge members.",
-      "lead": "Krayt is on the border of the Eastern Kingdoms and the Beastlands. Per Virel, the party will meet him soon.",
-      "lastSession": 29
-    },
-    {
-      "id": "hush",
-      "title": "The Hush",
-      "category": "faction",
-      "status": "resolved",
-      "region": "baldurs-gate",
-      "giver": "The Flaming Fist",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "flaming-fist"
-      ],
-      "stakes": "Nine people vanished from the Lower City.",
-      "lead": "Banderhobbs killed. The Flaming Fist paid.",
-      "lastSession": 17
-    },
-    {
-      "id": "lamprey",
-      "title": "The Lamprey",
-      "category": "faction",
-      "status": "resolved",
-      "region": "neverwinter",
-      "giver": "Lord Edrion Vaelcrest",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-vaelcrest"
-      ],
-      "stakes": "A six-crew submersible. Board the Crown blockade's flagship during the bombing and take its orders, valuables and items before it sinks.",
-      "lead": "28 Kythorn, before dawn: boarded the Crown's Patience from below. Took the ship's sealed papers (Handout: Recovered Documents), its treasury of 1,240 gp, a Necklace of Adaptation, a Trident of Fish Command, a Wand of Binding (party loot), a dark scrying mirror, 4 Magistone charges and 2 kegs of powder. Captured an officer and a charmed powder monkey. Left the ship burning, holed and sinking. Per the papers: the Crown has demanded fealty from Houses Silvershield, Amcathra and Stormweather; Lord Marshal Rennic Haldevar governs the Crimson territories from the Citadel of the Raven; a Crown governor holds House Brightwood's lands; the Crown knows of Neverwinter's airship and is working on countermeasures; Althin Vaross's work is nearing completion and the Crown wants to test it on an unwilling populace. Returned about 11 am, 28 Kythorn, all six aboard. Per Lord Edrion's letter that night: the party are named Defenders of Neverwinter (freedom of the harbor, a seal for their door, a standing table at any waterfront tavern).",
-      "lastSession": 31
-    },
-    {
-      "id": "longsaddle-charter",
-      "title": "The Longsaddle Charter",
-      "category": "faction",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "Advocate Ineth Ravelle",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-vaelcrest",
-        "miners-guild"
-      ],
-      "stakes": "House Vaelcrest wanted Griffon's Nest; Longsaddle wanted wages, protection and a say in its future.",
-      "lead": "Charter signed at Feldryn's.",
-      "lastSession": 26
-    },
-    {
-      "id": "neverwinter-hearth",
-      "title": "The Neverwinter Hearth",
-      "category": "faction",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "The Emberwatch",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "emberwatch"
-      ],
-      "stakes": "The Emberwatch has a hearth in Neverwinter. Handout: Emberwatch Field Ledger.",
-      "lead": "",
-      "lastSession": 26
-    },
-    {
-      "id": "ninth-life",
-      "title": "The Ninth Life",
-      "category": "side",
-      "status": "resolved",
-      "region": "",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "A sealed house of Bast.",
-      "lead": "The Ninth Life recovered from the Reliquary of Bast.",
-      "lastSession": 15
-    },
-    {
-      "id": "patience-prisoner",
-      "title": "The Officer from the Patience",
-      "category": "side",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "An officer was reporting the attack to King Darius by mirror when the party broke in. Bound, gagged and carried off in the Lamprey.",
-      "lead": "28 Kythorn: in the party's custody. 28 Kythorn, about 11 am: handed to a Neverwinter guard at the Lamprey's warehouse; a jailer was sent for.",
-      "lastSession": 31
-    },
-    {
-      "id": "proving",
-      "title": "The Proving",
-      "category": "request",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "Cass Stormrider",
-      "owners": [
-        "carver",
-        "jasper"
-      ],
-      "factions": [],
-      "stakes": "Monthly Problem from the Vaelcrest Collegium; shops compete. Flamerule's Problem (Carver saw it early, asked to destroy the copy): a device to quickly put out Crown fire ships, usable by someone who is not resonant.",
-      "lead": "Opens 1 Flamerule. Carver plans to enter with elemental Magistone; Headmaster Gambling showed him the Problem early. Carver and Edrion agreed to share findings once the Proving is over. 28 Kythorn: Carver and Jasper began a device using the enhanced water Magistone from Tarn Suldaver; rough design done, more research needed before the first test.",
-      "lastSession": 31
-    },
-    {
-      "id": "talfir",
-      "title": "The Quiet One at Talfir",
-      "category": "faction",
-      "status": "resolved",
-      "region": "",
-      "giver": "The Pale Lodge",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "pale-lodge"
-      ],
-      "stakes": "Pale Lodge contract on the Quiet One at Talfir.",
-      "lead": "Contract filled; Lodge coins notched.",
-      "lastSession": 14
-    },
-    {
-      "id": "redeemer",
-      "title": "The Redeemer's Core",
-      "category": "faction",
-      "status": "resolved",
-      "region": "neverwinter",
-      "giver": "Lord Edrion Vaelcrest, through Kael's deckhands",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-vaelcrest"
-      ],
-      "stakes": "Edrion's airship, built in a hidden hangar east of Neverwinter, is meant to break the Crown blockade.",
-      "lead": "Per Fenwhistle, 28 Kythorn: three bombing runs; one envelope holed; returned to its hangar. Crown line: 14 sunk, 5 burning, 2 aground, 3 scuttled and boarded. A Neverwinter frigate was lost to Crown mines. Lord Edrion flew aboard and took a splinter in the side (per his letter, not fatal). 61 Neverwinter marines killed.",
-      "lastSession": 31
-    },
-    {
-      "id": "ninth-bulkhead",
-      "title": "The Sealed North Shaft",
-      "category": "side",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "miners-guild"
-      ],
-      "stakes": "Nine men dug the sealed north section of the mine; none came out unchanged.",
-      "lead": "Completed.",
-      "lastSession": 26
-    },
-    {
-      "id": "stairwives",
-      "title": "The Stairwives",
-      "category": "side",
-      "status": "resolved",
-      "region": "baldurs-gate",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "flaming-fist"
-      ],
-      "stakes": "Find what was taking people from the poor quarters.",
-      "lead": "The party killed the banderhobb, uncovered the coven and informed the Flaming Fist.",
-      "lastSession": 17
-    },
-    {
-      "id": "steelwatch-waybill",
-      "title": "The Steelwatch Waybill",
-      "category": "faction",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "miners-guild"
-      ],
-      "stakes": "Deliver a wrecked caravan's waybill to the Miners' Guild Hall in Longsaddle.",
-      "lead": "Delivered to Guildmaster Tarn Suldaver.",
-      "lastSession": 21
-    },
-    {
-      "id": "vanished-house",
-      "title": "The Vanished House",
-      "category": "personal",
-      "status": "active",
-      "region": "starmantle",
-      "giver": "",
-      "owners": [
-        "hans",
-        "gustav"
-      ],
-      "factions": [],
-      "stakes": "House Ashvain vanished from its Starmantle estate in 1484 DR with no bodies, struggle or arcane trace. Handout: Ashvain Concordance.",
-      "lead": "Per Harwick: Adrion and Selise were being sent to Facility 6 when he last heard; plans may have changed. Per King Darius, 28 Kythorn (by scrying mirror): \"Your brother and sister ask after you… Your mother asks about you all the time.\" \"Adrion and Selise send you their best.\"",
-      "lastSession": 31
-    },
-    {
-      "id": "varsens-voice",
-      "title": "Varsen's Sisters",
-      "category": "personal",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "",
-      "owners": [
-        "varsen"
-      ],
-      "factions": [],
-      "stakes": "Brenna and Brunna borrowed 700 gp from Marrowmont's Table to buy two prospecting claims from Neverwinter Survey. They agreed to weekly payments and made none.",
-      "lead": "Per Bracken Tull's file: claims near the Bukhara Spires in central Gwyneth (Moonshaes), and near Kagar, a large village in the southeast of House Amcathra's lands on the Eastern Kingdoms border, by the Golden Plains. The sisters left Neverwinter about a month ago. Per Edrion: his people are looking. Per Tabaxi merchants in the Bazaar: the sisters' mother went missing searching for her husband.",
-      "lastSession": 31
-    },
-    {
-      "id": "onotaro-lost",
-      "title": "What Onotaro Lost",
-      "category": "personal",
-      "status": "active",
-      "region": "",
-      "giver": "",
-      "owners": [
-        "onotaro"
-      ],
-      "factions": [],
-      "stakes": "Onotaro has no memory of his life before Strike Team Four.",
-      "lead": "27 Kythorn: the hadozee is Huntmaster Virel of the West, one of four Huntmasters. Per Virel: they both come from the Aetherfold; Onotaro's role is \"much greater than a mere spelljammer\"; who he was is not Virel's to tell. Huntmaster Krayt of the East will tell him, and the party will meet Krayt soon.",
-      "lastSession": 29
-    },
-    {
-      "id": "miners-guild-won",
-      "title": "Winning the Miners' Guild",
-      "category": "faction",
-      "status": "resolved",
-      "region": "longsaddle",
-      "giver": "",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "miners-guild"
-      ],
-      "stakes": "Win the support of Longsaddle's Miners' Guild.",
-      "lead": "The Guild backs the party.",
-      "lastSession": 22
-    }
-  ],
-  "pursuits": [
-    {
-      "id": "carver-amplifier",
-      "pc": "carver",
-      "kind": "other",
-      "title": "Hans's amplifier",
-      "pickLabel": "",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "carver-bloodtithe",
-      "pc": "carver",
-      "kind": "other",
-      "title": "Bloodtithe, Varsen's axe",
-      "pickLabel": "",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "carver-elemental-magistone",
-      "pc": "carver",
-      "kind": "magistone",
-      "title": "Elemental Magistone understanding",
-      "pickLabel": "",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": false,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "carver-finger-guns",
-      "pc": "carver",
-      "kind": "other",
-      "title": "Finger guns",
-      "pickLabel": "",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "carver-nullstone-teleport",
-      "pc": "carver",
-      "kind": "magistone",
-      "title": "Nullstone teleportation",
-      "pickLabel": "",
-      "filled": 0,
-      "total": 10,
-      "needDays": 50,
-      "doneDays": 2,
-      "untracked": false,
-      "status": "active",
-      "teacher": "Huntmaster Virel (instruction)"
-    },
-    {
-      "id": "carver-ring-reading",
-      "pc": "carver",
-      "kind": "magistone",
-      "title": "Magistone dowsing (the ring)",
-      "pickLabel": "Raw stone, any grade",
-      "filled": 6,
-      "total": 6,
-      "needDays": 30,
-      "doneDays": 30,
-      "untracked": false,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "gustav-calligraphy",
-      "pc": "gustav",
-      "kind": "training",
-      "title": "Calligrapher's supplies",
-      "pickLabel": "Calligrapher's supplies",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "gustav-cure-scrolls-2",
-      "pc": "gustav",
-      "kind": "scroll",
-      "title": "Scrolls of Cure Wounds (5)",
-      "pickLabel": "1st level",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": false,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "gustav-cure-scrolls-3",
-      "pc": "gustav",
-      "kind": "scroll",
-      "title": "Scroll of Cure Wounds (1)",
-      "pickLabel": "1st level",
-      "filled": 1,
-      "total": 1,
-      "needDays": 1,
-      "doneDays": 1,
-      "untracked": false,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "gustav-cure-scrolls",
-      "pc": "gustav",
-      "kind": "scroll",
-      "title": "Scrolls of Cure Wounds",
-      "pickLabel": "1st level",
-      "filled": 1,
-      "total": 1,
-      "needDays": 2,
-      "doneDays": 2,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "hans-poisoners-kit",
-      "pc": "hans",
-      "kind": "training",
-      "title": "Poisoner's kit",
-      "pickLabel": "Poisoner's kit",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "jasper-animal-handling",
-      "pc": "jasper",
-      "kind": "skill",
-      "title": "Animal Handling",
-      "pickLabel": "Animal Handling",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": "Caravan drovers and the stablemaster"
-    },
-    {
-      "id": "onotaro-hatmaking",
-      "pc": "onotaro",
-      "kind": "craft",
-      "title": "Hatmaking",
-      "pickLabel": "",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "onotaro-magistone-craft",
-      "pc": "onotaro",
-      "kind": "magistone",
-      "title": "Integration into gear: Magistone craft",
-      "pickLabel": "Raw stone, any grade",
-      "filled": 2,
-      "total": 6,
-      "needDays": 30,
-      "doneDays": 10,
-      "untracked": false,
-      "status": "active",
-      "teacher": "Carver (observation)"
-    },
-    {
-      "id": "onotaro-medium-armor",
-      "pc": "onotaro",
-      "kind": "training",
-      "title": "Medium armor",
-      "pickLabel": "Medium armor",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "onotaro-targeting",
-      "pc": "onotaro",
-      "kind": "other",
-      "title": "The Reckoner's targeting",
-      "pickLabel": "",
-      "filled": 1,
-      "total": 1,
-      "needDays": 5,
-      "doneDays": 5,
-      "untracked": true,
-      "status": "complete",
-      "teacher": ""
-    },
-    {
-      "id": "varsen-skill-expert-asi",
-      "pc": "varsen",
-      "kind": "feat",
-      "title": "Skill Expert 3/3: +1 ability score",
-      "pickLabel": "Skill Expert",
-      "filled": 0,
-      "total": 10,
-      "needDays": 50,
-      "doneDays": 0,
-      "untracked": false,
-      "status": "active",
-      "teacher": ""
-    },
-    {
-      "id": "varsen-skill-expert-expertise",
-      "pc": "varsen",
-      "kind": "feat",
-      "title": "Skill Expert 2/3: Expertise",
-      "pickLabel": "Skill Expert",
-      "filled": 0,
-      "total": 10,
-      "needDays": 50,
-      "doneDays": 0,
-      "untracked": false,
-      "status": "active",
-      "teacher": ""
-    },
-    {
-      "id": "varsen-smithing",
-      "pc": "varsen",
-      "kind": "training",
-      "title": "Skill Expert 1/3: Smith's tools proficiency",
-      "pickLabel": "Smith's tools",
-      "filled": 10,
-      "total": 10,
-      "needDays": 50,
-      "doneDays": 50,
-      "untracked": false,
-      "status": "complete",
-      "teacher": "His father's lessons (from memory)"
-    },
-    {
-      "id": "varsen-stonecarving",
-      "pc": "varsen",
-      "kind": "training",
-      "title": "Mason's tools (stone carving)",
-      "pickLabel": "Mason's tools",
-      "filled": 0,
-      "total": 10,
-      "needDays": 50,
-      "doneDays": 0,
-      "untracked": false,
-      "status": "active",
-      "teacher": "Carver"
-    }
-  ],
-  "changesTitle": "After Session 31",
-  "changes": [
-    "The Redeemer's Core: completed. The Crown blockade is broken",
-    "Updated: The Lamprey (the party are named Defenders of Neverwinter)",
-    "Updated: The Officer from the Patience (handed to the guard)",
-    "Updated: The Proving (Carver and Jasper begin their device)",
-    "Updated: The Flaunty Flagon (Odessa Lark may join)",
-    "Updated: Gull Rock",
-    "Carver's Nullstone teleportation: 2 of 50 days",
-    "The date is now 29 Kythorn 1487 DR"
-  ],
-  "changesId": "b36d4bdad229"
+  {
+   "id": "hans",
+   "name": "Hans Ashvain",
+   "cls": "Bard · College of Whispers"
+  },
+  {
+   "id": "gustav",
+   "name": "Gustav Ashvain",
+   "cls": "Cleric of Bast"
+  },
+  {
+   "id": "varsen",
+   "name": "Varsen Gleamhammer",
+   "cls": "Barbarian"
+  },
+  {
+   "id": "onotaro",
+   "name": "Onotaro",
+   "cls": "Giff · ranged specialist"
+  }
+ ],
+ "factions": [
+  {
+   "id": "emberwatch",
+   "name": "The Emberwatch",
+   "blurb": "The secret order the party is Emberbound to."
+  },
+  {
+   "id": "miners-guild",
+   "name": "The Miners' Guild",
+   "blurb": "Longsaddle's guild, headed by Tarn Suldaver."
+  },
+  {
+   "id": "flaming-fist",
+   "name": "The Flaming Fist",
+   "blurb": "Baldur's Gate's mercenary city guard."
+  },
+  {
+   "id": "pale-lodge",
+   "name": "The Pale Lodge",
+   "blurb": "Hunters of false gods. Blue tabard, gold circle."
+  },
+  {
+   "id": "house-vaelcrest",
+   "name": "House Vaelcrest",
+   "blurb": "Lord Edrion's house, holding Neverwinter against the Crown."
+  },
+  {
+   "id": "house-crimson",
+   "name": "House Crimson",
+   "blurb": "Creed's house and the party's original patrons."
+  }
+ ],
+ "quests": [
+  {
+   "id": "collegium-lecture",
+   "title": "A Lecture at the Collegium",
+   "category": "personal",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "Headmaster Gambling, Vaelcrest Collegium",
+   "owners": [
+    "carver"
+   ],
+   "factions": [],
+   "stakes": "The Headmaster asked Carver to give his students a guest lecture.",
+   "lead": "Agreed, for after the blockade breaks. The Headmaster will find Carver at the Rail.",
+   "lastSession": 29
+  },
+  {
+   "id": "castle-never",
+   "title": "Audience at Castle Never",
+   "category": "faction",
+   "status": "resolved",
+   "region": "neverwinter",
+   "giver": "Lord Edrion Vaelcrest, by Advocate Ineth Ravelle",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-vaelcrest"
+   ],
+   "stakes": "Lord Edrion wants to meet the party about the raw face at Griffon's Nest. Ravelle's written promises are pending: property, a liquor licence, unlimited Magistone with sharing, Carver's rights, intel for Varsen. Handout: The Summons to Neverwinter.",
+   "lead": "Met Lord Edrion at Castle Never, 25 Kythorn. The party will work with Neverwinter as allies, not under its command. The twins' property has been delivered; the other promises have not yet been discussed.",
+   "lastSession": 28
+  },
+  {
+   "id": "banquet",
+   "title": "The Banquet",
+   "category": "main",
+   "status": "resolved",
+   "region": "cormyr",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Escape Suzail after the Banquet Betrayal.",
+   "lead": "Escaped.",
+   "lastSession": 12
+  },
+  {
+   "id": "bloodtithe",
+   "title": "The Bloodtithe",
+   "category": "personal",
+   "status": "resolved",
+   "region": "",
+   "giver": "",
+   "owners": [
+    "varsen"
+   ],
+   "factions": [],
+   "stakes": "A weapon commissioned for Varsen.",
+   "lead": "Bloodtithe forged for Varsen.",
+   "lastSession": 15
+  },
+  {
+   "id": "cass-research",
+   "title": "Cass Stormrider's Research",
+   "category": "request",
+   "status": "active",
+   "region": "longsaddle",
+   "giver": "Cass Stormrider",
+   "owners": [
+    "jasper",
+    "carver"
+   ],
+   "factions": [],
+   "stakes": "Cass is testing coloured Magistone, including green, on living things.",
+   "lead": "Open question: does use on living things change the stone?",
+   "lastSession": 26
+  },
+  {
+   "id": "cobalt-covenant",
+   "title": "The Cobalt Covenant",
+   "category": "request",
+   "status": "rumored",
+   "region": "cormyr",
+   "giver": "Hans's Promenade contact",
+   "owners": [
+    "hans"
+   ],
+   "factions": [],
+   "stakes": "A rumored kobold conspiracy in Suzail's undercity.",
+   "lead": "Meeting set for the eastern wharf on the 29th. Nobody went; the date has passed.",
+   "lastSession": 10
+  },
+  {
+   "id": "covenant-dusk",
+   "title": "The Covenant of Dusk",
+   "category": "main",
+   "status": "active",
+   "region": "",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Five cultists in the cave below Secumber stabbed themselves to feed a statue, releasing the Unlit. The party destroyed it and kept the green mote it left. Handout: The Quiet Codex — The First Verse (Of Noise).",
+   "lead": "The lead cultist's pamphlet ends: 'The world will not end. It will exhale.' A sixth man had the Covenant's mark behind his left ear and the first chapter of a credo. The green mote was shown to a Pale Lodge Herald, 25 Kythorn (see Salt Fire). Per Virel, 27 Kythorn: the mote is true Titan essence. In the Aetherfold the Covenant operates as the Silicant Council. Varric Morvain has lived thousands of years, worships the Pale Regent, and is the greatest threat on this plane. Mass gatherings of faith can raise a Titan echo or open a rift to the Aetherfold. Crimson Magistone does not occur naturally; it is corrupted green \"life stone\".",
+   "lastSession": 29
+  },
+  {
+   "id": "creeds-ask",
+   "title": "Creed's Ask",
+   "category": "request",
+   "status": "dormant",
+   "region": "",
+   "giver": "Creed Crimson",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Creed asked the party to end the compulsion.",
+   "lead": "Creed left with Kael.",
+   "lastSession": 18
+  },
+  {
+   "id": "harwick",
+   "title": "The Doctor Will See You Now",
+   "category": "side",
+   "status": "resolved",
+   "region": "baldurs-gate",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Dr. Pell Harwick, a Facility 9 surgeon, was free in Baldur's Gate.",
+   "lead": "Found, interrogated and killed.",
+   "lastSession": 23
+  },
+  {
+   "id": "kolvar",
+   "title": "Dren Kolvar",
+   "category": "side",
+   "status": "active",
+   "region": "baldurs-gate",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Bounty hunter holding a warrant on the whole party: 250 gp each, 1,000 gp for either twin.",
+   "lead": "Bounties have tripled. He may still be tracking the party.",
+   "lastSession": 22
+  },
+  {
+   "id": "brightfire",
+   "title": "Echoes of Brightfire",
+   "category": "request",
+   "status": "resolved",
+   "region": "cormyr",
+   "giver": "Creed Crimson",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Find out what happened to Creed's mother, Corinne, in the sealed Brightfire Institute.",
+   "lead": "Vault opened; Corinne's fate learned. Vaross is alive. Carver received a Pale Lodge coin.",
+   "lastSession": 9
+  },
+  {
+   "id": "emberance",
+   "title": "Emberance",
+   "category": "faction",
+   "status": "resolved",
+   "region": "",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "emberwatch"
+   ],
+   "stakes": "",
+   "lead": "Completed.",
+   "lastSession": 13
+  },
+  {
+   "id": "flaunty-flagon",
+   "title": "The Flaunty Flagon",
+   "category": "personal",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "Osric Tolliver, Office of Deeds and Conveyance",
+   "owners": [
+    "hans",
+    "gustav"
+   ],
+   "factions": [],
+   "stakes": "The twins own the former Marrowgate Salon on Blacklake and plan to open a tavern and inn. Per Osric Tolliver: seven owners in nine years, 'a room that never feels empty', furnishings stay put.",
+   "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal.",
+   "lastSession": 32
+  },
+  {
+   "id": "crag-frame",
+   "title": "The Frame under the Crag",
+   "category": "personal",
+   "status": "active",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "carver"
+   ],
+   "factions": [],
+   "stakes": "Carver has claimed the Radiant Frame in Griffon's Nest.",
+   "lead": "Left under the Crag with instructions for moving it to the surface.",
+   "lastSession": 26
+  },
+  {
+   "id": "good-neighbor",
+   "title": "The Good Neighbor",
+   "category": "main",
+   "status": "active",
+   "region": "moonshae",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Varsen and Onotaro each carry a Good Neighbor coin, given with talk of gatherings and teachings in the Moonshaes.",
+   "lead": "Per Virel: the coin's sun lines up with House Morvain's seal (a rising sun ringed by a thousand hands) on a City of Shade document. He warns that large gatherings of faith can be misused.",
+   "lastSession": 29
+  },
+  {
+   "id": "green-harvest",
+   "title": "The Green Harvest",
+   "category": "side",
+   "status": "resolved",
+   "region": "",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Investigate the problem with Secumber's harvest.",
+   "lead": "Secumber's stone returned to Hessa.",
+   "lastSession": 21
+  },
+  {
+   "id": "pursuant",
+   "title": "The Grenholm Contract",
+   "category": "faction",
+   "status": "active",
+   "region": "moonshae",
+   "giver": "The Pale Lodge",
+   "owners": [
+    "party",
+    "carver"
+   ],
+   "factions": [
+    "pale-lodge"
+   ],
+   "stakes": "Find the Pale Lodge's missing Pursuant near Norfinn Lake. Payment: one question, one true answer.",
+   "lead": "Per Virel, 27 Kythorn: the Lodge adherent is missing on Norland; villagers report effigies washing ashore and a god they don't know. Per Virel, the effigies are for the Pale Regent. On completion, Carver is introduced to a soul-splitting teacher.",
+   "lastSession": 29
+  },
+  {
+   "id": "griffon-tithe",
+   "title": "The Griffon Tithe",
+   "category": "faction",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "miners-guild"
+   ],
+   "stakes": "Find who poisoned the griffons' tithe.",
+   "lead": "Traced to the meat store with Cass's bloodhound.",
+   "lastSession": 26
+  },
+  {
+   "id": "gull-rock",
+   "title": "Gull Rock",
+   "category": "request",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "Lord Fennick Daunt",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Daunt inherited Gull Rock from his great-aunt, Lady Odile Daunt. The harbor court condemned it last year, and the city still taxes it quarterly. Per Daunt: creatures attack anyone trying to remove them, there are mists, and dockworkers hear screams. Locals call it the Grey Maiden of Gull Rock. Reward: the island for 1 gp once it is certified safe.",
+   "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days.",
+   "lastSession": 31
+  },
+  {
+   "id": "hans-amplifier",
+   "title": "Hans's Amplifier",
+   "category": "personal",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "hans",
+    "carver"
+   ],
+   "factions": [],
+   "stakes": "Carver builds an amplifier for Hans.",
+   "lead": "Finished.",
+   "lastSession": 26
+  },
+  {
+   "id": "harpells",
+   "title": "The Harpells' Ledgers",
+   "category": "side",
+   "status": "rumored",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Someone in Longsaddle is reporting on the town to the Crown.",
+   "lead": "",
+   "lastSession": 21
+  },
+  {
+   "id": "heralds-maker",
+   "title": "The Heralds' Maker",
+   "category": "personal",
+   "status": "active",
+   "region": "",
+   "giver": "Huntmaster Virel",
+   "owners": [
+    "carver"
+   ],
+   "factions": [
+    "pale-lodge"
+   ],
+   "stakes": "Carver asked for the Lodge's promised Herald-making. Per Virel: Huntmaster Krayt of the East made the Heralds and would teach loyal Lodge members.",
+   "lead": "Krayt is on the border of the Eastern Kingdoms and the Beastlands. Per Virel, the party will meet him soon.",
+   "lastSession": 29
+  },
+  {
+   "id": "f6-manifests",
+   "title": "Hold for Onward: Facility 6",
+   "category": "main",
+   "status": "active",
+   "region": "moonshae",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Darion & Vasse ships Longsaddle's stone to an unnamed destination. Harwick named Facility 6 and said Althin Vaross is likely running research there.",
+   "lead": "Manifests at Lisbeth Crane's factor office read 'hold for onward — F6'. The party believes Harwick meant the mountains of Moray.",
+   "lastSession": 26
+  },
+  {
+   "id": "hush",
+   "title": "The Hush",
+   "category": "faction",
+   "status": "resolved",
+   "region": "baldurs-gate",
+   "giver": "The Flaming Fist",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "flaming-fist"
+   ],
+   "stakes": "Nine people vanished from the Lower City.",
+   "lead": "Banderhobbs killed. The Flaming Fist paid.",
+   "lastSession": 17
+  },
+  {
+   "id": "isolde-commission",
+   "title": "Isolde Varga's Commission",
+   "category": "personal",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "Isolde Varga, the Grey Anvil (Enclave)",
+   "owners": [
+    "gustav"
+   ],
+   "factions": [],
+   "stakes": "Won at Ring the Anvil. Isolde will forge one weapon of Gustav's choice from a cannon taken off a Crown ship (+1 weapon). Her labor is half rate for Gustav for life; materials at market rate.",
+   "lead": "Voucher in hand. Bring her a design.",
+   "lastSession": 32
+  },
+  {
+   "id": "lamprey",
+   "title": "The Lamprey",
+   "category": "faction",
+   "status": "resolved",
+   "region": "neverwinter",
+   "giver": "Lord Edrion Vaelcrest",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-vaelcrest"
+   ],
+   "stakes": "A six-crew submersible. Board the Crown blockade's flagship during the bombing and take its orders, valuables and items before it sinks.",
+   "lead": "28 Kythorn, before dawn: boarded the Crown's Patience from below. Took the ship's sealed papers (Handout: Recovered Documents), its treasury of 1,240 gp, a Necklace of Adaptation, a Trident of Fish Command, a Wand of Binding (party loot), a dark scrying mirror, 4 Magistone charges and 2 kegs of powder. Captured an officer and a charmed powder monkey. Left the ship burning, holed and sinking. Per the papers: the Crown has demanded fealty from Houses Silvershield, Amcathra and Stormweather; Lord Marshal Rennic Haldevar governs the Crimson territories from the Citadel of the Raven; a Crown governor holds House Brightwood's lands; the Crown knows of Neverwinter's airship and is working on countermeasures; Althin Vaross's work is nearing completion and the Crown wants to test it on an unwilling populace. Returned about 11 am, 28 Kythorn, all six aboard. Per Lord Edrion's letter that night: the party are named Defenders of Neverwinter (freedom of the harbor, a seal for their door, a standing table at any waterfront tavern).",
+   "lastSession": 31
+  },
+  {
+   "id": "lisbeth",
+   "title": "Lisbeth's Two Days",
+   "category": "side",
+   "status": "resolved",
+   "region": "neverwinter",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Lisbeth Crane is staying two days at her sister's.",
+   "lead": "27 Kythorn: collected from the East Gate holding cell. Working at The Flaunty Flagon.",
+   "lastSession": 29
+  },
+  {
+   "id": "longsaddle-charter",
+   "title": "The Longsaddle Charter",
+   "category": "faction",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "Advocate Ineth Ravelle",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-vaelcrest",
+    "miners-guild"
+   ],
+   "stakes": "House Vaelcrest wanted Griffon's Nest; Longsaddle wanted wages, protection and a say in its future.",
+   "lead": "Charter signed at Feldryn's.",
+   "lastSession": 26
+  },
+  {
+   "id": "neverwinter-hearth",
+   "title": "The Neverwinter Hearth",
+   "category": "faction",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "The Emberwatch",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "emberwatch"
+   ],
+   "stakes": "The Emberwatch has a hearth in Neverwinter. Handout: Emberwatch Field Ledger.",
+   "lead": "29 Kythorn, night: a spark from Ashhand: \"Back on the 1st at dawn. Keep a room with a lock and nobody in it. News of the war, word from the Isles, and something for Carver.\"",
+   "lastSession": 32
+  },
+  {
+   "id": "ninth-life",
+   "title": "The Ninth Life",
+   "category": "side",
+   "status": "resolved",
+   "region": "",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "A sealed house of Bast.",
+   "lead": "The Ninth Life recovered from the Reliquary of Bast.",
+   "lastSession": 15
+  },
+  {
+   "id": "patience-prisoner",
+   "title": "The Officer from the Patience",
+   "category": "side",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "An officer was reporting the attack to King Darius by mirror when the party broke in. Bound, gagged and carried off in the Lamprey.",
+   "lead": "28 Kythorn: in the party's custody. 28 Kythorn, about 11 am: handed to a Neverwinter guard at the Lamprey's warehouse; a jailer was sent for.",
+   "lastSession": 31
+  },
+  {
+   "id": "onotaro-hat",
+   "title": "Onotaro's Hat",
+   "category": "personal",
+   "status": "resolved",
+   "region": "baldurs-gate",
+   "giver": "",
+   "owners": [
+    "onotaro"
+   ],
+   "factions": [],
+   "stakes": "Win a hat from the Vestarian Daughters.",
+   "lead": "Won.",
+   "lastSession": 17
+  },
+  {
+   "id": "castle-shadow",
+   "title": "Operation Castle Shadow",
+   "category": "main",
+   "status": "resolved",
+   "region": "cormyr",
+   "giver": "Prince Theodric Obarskyr",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Take the Dawngate District and get beneath the palace.",
+   "lead": "General Althorn defeated at Dawngate. Party entered under the palace through the north storm culvert.",
+   "lastSession": 5
+  },
+  {
+   "id": "enduring-flesh",
+   "title": "Operation Enduring Flesh",
+   "category": "main",
+   "status": "resolved",
+   "region": "cormyr",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Find out what the Crown ran beneath the Lower City grain mill.",
+   "lead": "Facility 9 cleared and sealed. Ashvain Concordance recovered. Seraph woke.",
+   "lastSession": 12
+  },
+  {
+   "id": "gatefall",
+   "title": "Operation Gatefall",
+   "category": "main",
+   "status": "resolved",
+   "region": "cormyr",
+   "giver": "Lord Gaius Crimson",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Open Suzail's western gate before dawn.",
+   "lead": "Captured Crimson soldiers freed and armed. Radiant Frame destroyed. Commander Holst defeated. Western gate opened.",
+   "lastSession": 3
+  },
+  {
+   "id": "high-tower",
+   "title": "Operation High Tower",
+   "category": "main",
+   "status": "resolved",
+   "region": "cormyr",
+   "giver": "Prince Theodric Obarskyr",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-crimson"
+   ],
+   "stakes": "Clear the Moon Tower and take the throne room.",
+   "lead": "Tower cleared, prisoner freed, throne room taken. The Cormyrian Civil War ended.",
+   "lastSession": 6
+  },
+  {
+   "id": "owlbear-feathers",
+   "title": "Owlbear Feathers",
+   "category": "request",
+   "status": "rumored",
+   "region": "neverwinter",
+   "giver": "Archmaester Sulfuras Honnold, Circle of the Arcane Eye",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Posted request for feathers from a specific group of owlbears in the Neverwinter Wood.",
+   "lead": "Ask for Honnold at the Circle of the Arcane Eye.",
+   "lastSession": 28
+  },
+  {
+   "id": "pit-or-purse",
+   "title": "Pit or Purse",
+   "category": "personal",
+   "status": "resolved",
+   "region": "neverwinter",
+   "giver": "Bracken Tull, for Lady Vessa Marrowmont",
+   "owners": [
+    "varsen"
+   ],
+   "factions": [],
+   "stakes": "Contract signed 26 Kythorn: win three fights at the Gullet and the 700-crown Gleamhammer debt is cleared, plus 10% of the take above the first 700 gp. Yield (weapon down, both hands up) or die and the debt becomes three open-ended tasks for Marrowmont. Per Edrion: the paper is legitimate. Per Tull: a good show earns what they know about Varsen's sisters.",
+   "lead": "26 Kythorn: won fight 3 (a froghemoth). Brass Oakum burned the debt paper in the arena. Party's share of the take: 154 gp.",
+   "lastSession": 29
+  },
+  {
+   "id": "proving",
+   "title": "The Proving",
+   "category": "request",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "Cass Stormrider",
+   "owners": [
+    "carver",
+    "jasper"
+   ],
+   "factions": [],
+   "stakes": "Monthly Problem from the Vaelcrest Collegium; shops compete. Flamerule's Problem (Carver saw it early, asked to destroy the copy): a device to quickly put out Crown fire ships, usable by someone who is not resonant.",
+   "lead": "Opens 1 Flamerule. Carver plans to enter with elemental Magistone; Headmaster Gambling showed him the Problem early. Carver and Edrion agreed to share findings once the Proving is over. 28 Kythorn: Carver and Jasper began a device using the enhanced water Magistone from Tarn Suldaver; rough design done, more research needed before the first test.",
+   "lastSession": 31
+  },
+  {
+   "id": "talfir",
+   "title": "The Quiet One at Talfir",
+   "category": "faction",
+   "status": "resolved",
+   "region": "",
+   "giver": "The Pale Lodge",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "pale-lodge"
+   ],
+   "stakes": "Pale Lodge contract on the Quiet One at Talfir.",
+   "lead": "Contract filled; Lodge coins notched.",
+   "lastSession": 14
+  },
+  {
+   "id": "redeemer",
+   "title": "The Redeemer's Core",
+   "category": "faction",
+   "status": "resolved",
+   "region": "neverwinter",
+   "giver": "Lord Edrion Vaelcrest, through Kael's deckhands",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-vaelcrest"
+   ],
+   "stakes": "Edrion's airship, built in a hidden hangar east of Neverwinter, is meant to break the Crown blockade.",
+   "lead": "Per Fenwhistle, 28 Kythorn: three bombing runs; one envelope holed; returned to its hangar. Crown line: 14 sunk, 5 burning, 2 aground, 3 scuttled and boarded. A Neverwinter frigate was lost to Crown mines. Lord Edrion flew aboard and took a splinter in the side (per his letter, not fatal). 61 Neverwinter marines killed.",
+   "lastSession": 31
+  },
+  {
+   "id": "salt-fire",
+   "title": "Salt Fire",
+   "category": "faction",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "A Pale Lodge Herald at the Horologe",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "pale-lodge"
+   ],
+   "stakes": "Per the Lodge, false-god blight has settled on Neverwinter. Salt Fire reveals and tracks it. Use it in unusual places and report back.",
+   "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending).",
+   "lastSession": 29
+  },
+  {
+   "id": "ninth-bulkhead",
+   "title": "The Sealed North Shaft",
+   "category": "side",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "miners-guild"
+   ],
+   "stakes": "Nine men dug the sealed north section of the mine; none came out unchanged.",
+   "lead": "Completed.",
+   "lastSession": 26
+  },
+  {
+   "id": "seraph",
+   "title": "Seraph",
+   "category": "main",
+   "status": "dormant",
+   "region": "cormyr",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [],
+   "stakes": "Seraph woke in Facility 9. Handout: Project: Seraph – Player Facing.",
+   "lead": "Per Harwick: charged from a relic holding a piece of Bast, killed most of the room at its trials, may still be beneath Suzail. Per Virel: an \"abomination\"; that it spared the party is rare, but some false gods have been reported to act without malice.",
+   "lastSession": 31
+  },
+  {
+   "id": "stairwives",
+   "title": "The Stairwives",
+   "category": "side",
+   "status": "resolved",
+   "region": "baldurs-gate",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "flaming-fist"
+   ],
+   "stakes": "Find what was taking people from the poor quarters.",
+   "lead": "The party killed the banderhobb, uncovered the coven and informed the Flaming Fist.",
+   "lastSession": 17
+  },
+  {
+   "id": "steelwatch-waybill",
+   "title": "The Steelwatch Waybill",
+   "category": "faction",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "miners-guild"
+   ],
+   "stakes": "Deliver a wrecked caravan's waybill to the Miners' Guild Hall in Longsaddle.",
+   "lead": "Delivered to Guildmaster Tarn Suldaver.",
+   "lastSession": 21
+  },
+  {
+   "id": "griffons-nest",
+   "title": "Taking Griffon's Nest",
+   "category": "faction",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "house-vaelcrest"
+   ],
+   "stakes": "Take Griffon's Nest from Darion & Vasse.",
+   "lead": "Nest taken by midnight.",
+   "lastSession": 25
+  },
+  {
+   "id": "vanished-house",
+   "title": "The Vanished House",
+   "category": "personal",
+   "status": "active",
+   "region": "starmantle",
+   "giver": "",
+   "owners": [
+    "hans",
+    "gustav"
+   ],
+   "factions": [],
+   "stakes": "House Ashvain vanished from its Starmantle estate in 1484 DR with no bodies, struggle or arcane trace. Handout: Ashvain Concordance.",
+   "lead": "Per Harwick: Adrion and Selise were being sent to Facility 6 when he last heard; plans may have changed. Per King Darius, 28 Kythorn (by scrying mirror): \"Your brother and sister ask after you… Your mother asks about you all the time.\" \"Adrion and Selise send you their best.\" 29 Kythorn, per tarot reader Nan Corvelle. To Gustav: a mother at a window asking the same question every day, and a reunion of three cups, the third a girl's (Gustav insists there are four). To Hans: a brother singing in his key, lost and still waiting for an answer.",
+   "lastSession": 32
+  },
+  {
+   "id": "varsens-voice",
+   "title": "Varsen's Sisters",
+   "category": "personal",
+   "status": "active",
+   "region": "neverwinter",
+   "giver": "",
+   "owners": [
+    "varsen"
+   ],
+   "factions": [],
+   "stakes": "Brenna and Brunna borrowed 700 gp from Marrowmont's Table to buy two prospecting claims from Neverwinter Survey. They agreed to weekly payments and made none.",
+   "lead": "Per Bracken Tull's file: claims near the Bukhara Spires in central Gwyneth (Moonshaes), and near Kagar, a large village in the southeast of House Amcathra's lands on the Eastern Kingdoms border, by the Golden Plains. The sisters left Neverwinter about a month ago. Per Edrion: his people are looking. Per Tabaxi merchants in the Bazaar: the sisters' mother went missing searching for her husband. 29 Kythorn, per Nan Corvelle: \"A woman with your jaw, across the water, near a stone that shouldn't be there.\"",
+   "lastSession": 32
+  },
+  {
+   "id": "onotaro-lost",
+   "title": "What Onotaro Lost",
+   "category": "personal",
+   "status": "active",
+   "region": "",
+   "giver": "",
+   "owners": [
+    "onotaro"
+   ],
+   "factions": [],
+   "stakes": "Onotaro has no memory of his life before Strike Team Four.",
+   "lead": "27 Kythorn: the hadozee is Huntmaster Virel of the West, one of four Huntmasters. Per Virel: they both come from the Aetherfold; Onotaro's role is \"much greater than a mere spelljammer\"; who he was is not Virel's to tell. Huntmaster Krayt of the East will tell him, and the party will meet Krayt soon. 29 Kythorn, per Nan Corvelle: something buried in sand is being dug up, and \"it'll know your name before you do.\"",
+   "lastSession": 32
+  },
+  {
+   "id": "miners-guild-won",
+   "title": "Winning the Miners' Guild",
+   "category": "faction",
+   "status": "resolved",
+   "region": "longsaddle",
+   "giver": "",
+   "owners": [
+    "party"
+   ],
+   "factions": [
+    "miners-guild"
+   ],
+   "stakes": "Win the support of Longsaddle's Miners' Guild.",
+   "lead": "The Guild backs the party.",
+   "lastSession": 22
+  }
+ ],
+ "pursuits": [
+  {
+   "id": "carver-amplifier",
+   "pc": "carver",
+   "kind": "other",
+   "title": "Hans's amplifier",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "carver-bloodtithe",
+   "pc": "carver",
+   "kind": "other",
+   "title": "Bloodtithe, Varsen's axe",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "carver-elemental-magistone",
+   "pc": "carver",
+   "kind": "magistone",
+   "title": "Elemental Magistone understanding",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": false,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "carver-finger-guns",
+   "pc": "carver",
+   "kind": "other",
+   "title": "Finger guns",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "carver-nullstone-teleport",
+   "pc": "carver",
+   "kind": "magistone",
+   "title": "Nullstone teleportation",
+   "pickLabel": "",
+   "filled": 0,
+   "total": 10,
+   "needDays": 50,
+   "doneDays": 2,
+   "untracked": false,
+   "status": "active",
+   "teacher": "Huntmaster Virel (instruction)"
+  },
+  {
+   "id": "carver-ring-reading",
+   "pc": "carver",
+   "kind": "magistone",
+   "title": "Magistone dowsing (the ring)",
+   "pickLabel": "Raw stone, any grade",
+   "filled": 6,
+   "total": 6,
+   "needDays": 30,
+   "doneDays": 30,
+   "untracked": false,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "gustav-calligraphy",
+   "pc": "gustav",
+   "kind": "training",
+   "title": "Calligrapher's supplies",
+   "pickLabel": "Calligrapher's supplies",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "gustav-cure-scrolls",
+   "pc": "gustav",
+   "kind": "scroll",
+   "title": "Scrolls of Cure Wounds",
+   "pickLabel": "1st level",
+   "filled": 1,
+   "total": 1,
+   "needDays": 2,
+   "doneDays": 2,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "gustav-cure-scrolls-2",
+   "pc": "gustav",
+   "kind": "scroll",
+   "title": "Scrolls of Cure Wounds (5)",
+   "pickLabel": "1st level",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": false,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "gustav-cure-scrolls-3",
+   "pc": "gustav",
+   "kind": "scroll",
+   "title": "Scroll of Cure Wounds (1)",
+   "pickLabel": "1st level",
+   "filled": 1,
+   "total": 1,
+   "needDays": 1,
+   "doneDays": 1,
+   "untracked": false,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "hans-poisoners-kit",
+   "pc": "hans",
+   "kind": "training",
+   "title": "Poisoner's kit",
+   "pickLabel": "Poisoner's kit",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "jasper-animal-handling",
+   "pc": "jasper",
+   "kind": "skill",
+   "title": "Animal Handling",
+   "pickLabel": "Animal Handling",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": "Caravan drovers and the stablemaster"
+  },
+  {
+   "id": "onotaro-hatmaking",
+   "pc": "onotaro",
+   "kind": "craft",
+   "title": "Hatmaking",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "onotaro-magistone-craft",
+   "pc": "onotaro",
+   "kind": "magistone",
+   "title": "Integration into gear: Magistone craft",
+   "pickLabel": "Raw stone, any grade",
+   "filled": 2,
+   "total": 6,
+   "needDays": 30,
+   "doneDays": 10,
+   "untracked": false,
+   "status": "active",
+   "teacher": "Carver (observation)"
+  },
+  {
+   "id": "onotaro-medium-armor",
+   "pc": "onotaro",
+   "kind": "training",
+   "title": "Medium armor",
+   "pickLabel": "Medium armor",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "onotaro-targeting",
+   "pc": "onotaro",
+   "kind": "other",
+   "title": "The Reckoner's targeting",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "varsen-cutlass",
+   "pc": "varsen",
+   "kind": "craft",
+   "title": "The cutlass",
+   "pickLabel": "",
+   "filled": 1,
+   "total": 1,
+   "needDays": 5,
+   "doneDays": 5,
+   "untracked": true,
+   "status": "complete",
+   "teacher": ""
+  },
+  {
+   "id": "varsen-skill-expert-asi",
+   "pc": "varsen",
+   "kind": "feat",
+   "title": "Skill Expert 3/3: +1 ability score",
+   "pickLabel": "Skill Expert",
+   "filled": 0,
+   "total": 10,
+   "needDays": 50,
+   "doneDays": 0,
+   "untracked": false,
+   "status": "active",
+   "teacher": ""
+  },
+  {
+   "id": "varsen-skill-expert-expertise",
+   "pc": "varsen",
+   "kind": "feat",
+   "title": "Skill Expert 2/3: Expertise",
+   "pickLabel": "Skill Expert",
+   "filled": 0,
+   "total": 10,
+   "needDays": 50,
+   "doneDays": 0,
+   "untracked": false,
+   "status": "active",
+   "teacher": ""
+  },
+  {
+   "id": "varsen-smithing",
+   "pc": "varsen",
+   "kind": "training",
+   "title": "Skill Expert 1/3: Smith's tools proficiency",
+   "pickLabel": "Smith's tools",
+   "filled": 10,
+   "total": 10,
+   "needDays": 50,
+   "doneDays": 50,
+   "untracked": false,
+   "status": "complete",
+   "teacher": "His father's lessons (from memory)"
+  },
+  {
+   "id": "varsen-stonecarving",
+   "pc": "varsen",
+   "kind": "training",
+   "title": "Mason's tools (stone carving)",
+   "pickLabel": "Mason's tools",
+   "filled": 0,
+   "total": 10,
+   "needDays": 50,
+   "doneDays": 0,
+   "untracked": false,
+   "status": "active",
+   "teacher": "Carver"
+  }
+ ],
+ "changesTitle": "After Session 32",
+ "changes": [
+  "Ashhand returns 1 Flamerule at dawn (The Neverwinter Hearth)",
+  "Updated: The Flaunty Flagon (Nan Corvelle will read at the opening)",
+  "Updated: The Vanished House (the twins' tarot readings)",
+  "Updated: Varsen's Sisters",
+  "Updated: What Onotaro Lost",
+  "New: Isolde Varga's Commission (Gustav)",
+  "Varsen's cutlass: complete",
+  "The date is now 29 Kythorn 1487 DR (night)"
+ ],
+ "changesId": "9c9d09f5a2e6"
 }

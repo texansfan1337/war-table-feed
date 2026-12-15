@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T05:08:44Z",
+  "generated": "2026-12-15T18:01:11Z",
   "warTableUrl": "https://texansfan1337.github.io/war-table-feed/",
   "calendar": {
-    "label": "29 Kythorn 1487 DR (night)",
+    "label": "30 Kythorn 1487 DR (night)",
     "year": 1487,
     "month": "Kythorn",
-    "day": 29,
+    "day": 30,
     "fest": null,
-    "nextSession": 33
+    "nextSession": 34
   },
   "regions": {
     "longsaddle": "Longsaddle & Griffon's Nest",
@@ -289,8 +289,8 @@
       ],
       "factions": [],
       "stakes": "The twins own the former Marrowgate Salon on Blacklake and plan to open a tavern and inn. Per Osric Tolliver: seven owners in nine years, 'a room that never feels empty', furnishings stay put.",
-      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal.",
-      "lastSession": 32
+      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal. 30 Kythorn: crown molding approved. Dance floor was refinished, not replaced; Gustav demanded new boards at cost from Varner's Woodworks. Sommelier candidates: Aurelien Dask (Beached Leviathan), Gerta Hollowell (Eastgate Groves). Stage manager candidates: Iolo Pentreath, Wesna Copperkettle. Per a former Moonstone Mask stagehand: Madame Doln has blacklisted Iolo and will act against anyone who hires him. Gustav plans to handle security hiring himself.",
+      "lastSession": 33
     },
     {
       "id": "crag-frame",
@@ -319,8 +319,8 @@
       ],
       "factions": [],
       "stakes": "Varsen and Onotaro each carry a Good Neighbor coin, given with talk of gatherings and teachings in the Moonshaes.",
-      "lead": "Per Virel: the coin's sun lines up with House Morvain's seal (a rising sun ringed by a thousand hands) on a City of Shade document. He warns that large gatherings of faith can be misused.",
-      "lastSession": 29
+      "lead": "Per Virel: the coin's sun lines up with House Morvain's seal (a rising sun ringed by a thousand hands) on a City of Shade document. He warns that large gatherings of faith can be misused. 30 Kythorn: heralds in white across Neverwinter are handing out coins and inviting people to Rogarshein, Moonshae Isles, for \"the meeting of the Good Neighbors\".",
+      "lastSession": 33
     },
     {
       "id": "green-harvest",
@@ -384,8 +384,8 @@
       ],
       "factions": [],
       "stakes": "Daunt inherited Gull Rock from his great-aunt, Lady Odile Daunt. The harbor court condemned it last year, and the city still taxes it quarterly. Per Daunt: creatures attack anyone trying to remove them, there are mists, and dockworkers hear screams. Locals call it the Grey Maiden of Gull Rock. Reward: the island for 1 gp once it is certified safe.",
-      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days.",
-      "lastSession": 31
+      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days. 30 Kythorn, per harbor gossip: howls and screams on full moons and foggy nights; dozens of sea creatures ashore, acting erratically, sometimes attacking; visitors feel watched; a gray maiden seen on the north side. Formerly cheap extended-stay lodging for journeymen.",
+      "lastSession": 33
     },
     {
       "id": "hans-amplifier",
@@ -466,21 +466,6 @@
       "stakes": "Nine people vanished from the Lower City.",
       "lead": "Banderhobbs killed. The Flaming Fist paid.",
       "lastSession": 17
-    },
-    {
-      "id": "isolde-commission",
-      "title": "Isolde Varga's Commission",
-      "category": "personal",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "Isolde Varga, the Grey Anvil (Enclave)",
-      "owners": [
-        "gustav"
-      ],
-      "factions": [],
-      "stakes": "Won at Ring the Anvil. Isolde will forge one weapon of Gustav's choice from a cannon taken off a Crown ship (+1 weapon). Her labor is half rate for Gustav for life; materials at market rate.",
-      "lead": "Voucher in hand. Bring her a design.",
-      "lastSession": 32
     },
     {
       "id": "lamprey",
@@ -705,8 +690,8 @@
       ],
       "factions": [],
       "stakes": "Monthly Problem from the Vaelcrest Collegium; shops compete. Flamerule's Problem (Carver saw it early, asked to destroy the copy): a device to quickly put out Crown fire ships, usable by someone who is not resonant.",
-      "lead": "Opens 1 Flamerule. Carver plans to enter with elemental Magistone; Headmaster Gambling showed him the Problem early. Carver and Edrion agreed to share findings once the Proving is over. 28 Kythorn: Carver and Jasper began a device using the enhanced water Magistone from Tarn Suldaver; rough design done, more research needed before the first test.",
-      "lastSession": 31
+      "lead": "Opens 1 Flamerule. Carver plans to enter with elemental Magistone; Headmaster Gambling showed him the Problem early. Carver and Edrion agreed to share findings once the Proving is over. 28 Kythorn: Carver and Jasper began a device using the enhanced water Magistone from Tarn Suldaver; rough design done, more research needed before the first test. 30 Kythorn: device finished. Entry: Carver and Associates, 1 Flamerule, 4 PM, at the Rim. Must explain the device, then talk another person through using it. Jasper is on Carver's team. Onotaro used it successfully in practice.",
+      "lastSession": 33
     },
     {
       "id": "talfir",
@@ -904,6 +889,21 @@
       "stakes": "Win the support of Longsaddle's Miners' Guild.",
       "lead": "The Guild backs the party.",
       "lastSession": 22
+    },
+    {
+      "id": "isolde-commission",
+      "title": "Ysolde Varga's Commission",
+      "category": "personal",
+      "status": "resolved",
+      "region": "neverwinter",
+      "giver": "Ysolde Varga, the Grey Anvil (Enclave)",
+      "owners": [
+        "gustav"
+      ],
+      "factions": [],
+      "stakes": "Won at Ring the Anvil. Ysolde will forge one weapon of Gustav's choice from a cannon taken off a Crown ship (+1 weapon). Her labor is half rate for Gustav for life; materials at market rate.",
+      "lead": "+1 half plate made for Gustav, 30 Kythorn. Half-rate labor for life still stands.",
+      "lastSession": 33
     }
   ],
   "pursuits": [
@@ -1202,16 +1202,14 @@
       "teacher": "Carver"
     }
   ],
-  "changesTitle": "After Session 32",
+  "changesTitle": "After Session 33",
   "changes": [
-    "Ashhand returns 1 Flamerule at dawn (The Neverwinter Hearth)",
-    "Updated: The Flaunty Flagon (Nan Corvelle will read at the opening)",
-    "Updated: The Vanished House (the twins' tarot readings)",
-    "Updated: Varsen's Sisters",
-    "Updated: What Onotaro Lost",
-    "New: Isolde Varga's Commission (Gustav)",
-    "Varsen's cutlass: complete",
-    "The date is now 29 Kythorn 1487 DR (night)"
+    "The Proving: device finished; Carver and Associates present 1 Flamerule, 4 PM, at the Rim",
+    "Updated: The Flaunty Flagon (floors being replaced; sommelier and stage manager candidates)",
+    "Updated: Gull Rock (harbor gossip)",
+    "Updated: The Good Neighbor (heralds in Neverwinter, gathering at Rogarshein)",
+    "Resolved: Ysolde Varga's Commission (+1 half plate for Gustav)",
+    "The date is now 30 Kythorn 1487 DR (night)"
   ],
-  "changesId": "9c9d09f5a2e6"
+  "changesId": "c99517cfd182"
 }

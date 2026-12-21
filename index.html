@@ -76,6 +76,20 @@ h2 small{font:13px "IBM Plex Mono",monospace;color:var(--faint)}
 .mapnote a{color:var(--ember)}
 .maplink{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:3px;padding:1px 6px;background:none;color:var(--ember);cursor:pointer}
 .maplink:hover{border-color:var(--ember)}
+.purse{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:6px}
+.purse .stat.total{border-top:3px solid var(--ember)}
+.purse .gold .n{color:var(--brass)}
+.loot{width:100%;border-collapse:collapse;font-size:14.5px;table-layout:fixed;min-width:560px}
+.loot th{text-align:left;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding:8px 10px;border-bottom:1px solid var(--line)}
+.loot td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.loot tbody tr:last-child td{border-bottom:0}
+.loot td.n{font:600 17px/1.2 Grenze,serif}
+.loot td.m{font:13px "IBM Plex Mono",monospace;color:var(--ink);white-space:nowrap}
+.loot td.m.unk{color:var(--faint)}
+.loot td.nt{color:var(--mute)}
+.loot .mnote{display:none;font:14px/1.4 "IBM Plex Sans Condensed",sans-serif;color:var(--mute);margin-top:3px}
+@media (max-width:600px){.loot{min-width:0}.loot col.c1{width:58%}.loot col.c2{width:24%}.loot col.c3{width:18%}.loot col.c4,.loot th:nth-child(4),.loot td.nt{display:none}.loot .mnote{display:block}.loot td.n{font-size:16px}.purse .stat.total{grid-column:1/-1}}
+.loot col.c1{width:34%}.loot col.c2{width:13%}.loot col.c3{width:11%}
 .empty{color:var(--mute);padding:24px;border:1px dashed var(--line);border-radius:6px;text-align:center}
 .err{color:var(--s-failed)}
 [hidden]{display:none!important}
@@ -100,6 +114,7 @@ h2 small{font:13px "IBM Plex Mono",monospace;color:var(--faint)}
     <button role="tab" data-tab="factions" aria-selected="false">Factions</button>
     <button role="tab" data-tab="pursuits" aria-selected="false">Pursuits</button>
     <button role="tab" data-tab="maps" aria-selected="false">Maps</button>
+    <button role="tab" data-tab="loot" aria-selected="false">Loot</button>
   </nav>
 
   <div class="filters" id="filters"></div>
@@ -230,6 +245,33 @@ function renderMaps() {
     el("iframe", {class: "mapframe", src: m.path, title: `${m.name} map`}));
 }
 
+let L = null;
+const gpTxt = n => n.toLocaleString("en-US", {maximumFractionDigits: 1});
+function renderLoot(v) {
+  if (!L) return v.append(el("div", {class: "empty"}, "The loot list couldn't be loaded. Try again shortly."));
+  const c = L.coins;
+  v.append(el("div", {class: "purse"},
+    ...[[`≈ ${gpTxt(L.purseGp)} gp`, "Party purse", "total"], [gpTxt(c.pp), "Platinum", ""], [gpTxt(c.gp), "Gold", "gold"], [gpTxt(c.sp), "Silver", ""], [gpTxt(c.cp), "Copper", ""]]
+      .map(([n, l, k]) => el("div", {class: `stat ${k}`}, el("div", {class: "n"}, n), el("div", {class: "l"}, l)))));
+  for (const cat of L.categories) {
+    const items = L.items.filter(i => i.cat === cat.id);
+    if (!items.length) continue;
+    v.append(el("h2", {}, cat.name, el("small", {}, `${items.length} ${items.length === 1 ? "entry" : "entries"}`)),
+      el("div", {class: "tbl"}, el("table", {class: "loot"},
+        el("colgroup", {}, el("col", {class: "c1"}), el("col", {class: "c2"}), el("col", {class: "c3"}), el("col", {class: "c4"})),
+        el("thead", {}, el("tr", {}, ["Item", "Qty", "Value", "Notes"].map(h => el("th", {scope: "col"}, h)))),
+        el("tbody", {}, items.map(i => el("tr", {},
+          el("td", {class: "n"}, i.name, i.note ? el("div", {class: "mnote"}, i.note) : null),
+          el("td", {class: "m"}, i.qty),
+          el("td", {class: i.value == null ? "m unk" : "m"}, i.value == null ? "?" : `${gpTxt(i.value)} gp`),
+          el("td", {class: "nt"}, i.note || "")))))));
+  }
+  const unk = L.items.filter(i => i.value == null).length;
+  v.append(el("div", {class: "foot", style: "margin-top:28px;border-top:1px solid var(--line);padding-top:12px"},
+    el("span", {}, `Known value of goods: ${gpTxt(L.knownGoodsGp)} gp · ${unk} unvalued`),
+    el("span", {}, `Synced ${new Date(L.synced).toLocaleString([], {dateStyle: "medium", timeStyle: "short"})}`)));
+}
+
 function render() {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
   const onMaps = tab === "maps";
@@ -238,8 +280,9 @@ function render() {
   document.getElementById("filters").hidden = onMaps;
   if (onMaps) { history.replaceState(null, "", "#map=" + mapId); return renderMaps(); }
   if (location.hash.startsWith("#map=")) history.replaceState(null, "", location.pathname);
-  renderFilters();
   const v = document.getElementById("view");
+  if (tab === "loot") { document.getElementById("filters").hidden = true; v.replaceChildren(); return renderLoot(v); }
+  renderFilters();
   v.replaceChildren();
   ({open: renderOpen, done: renderDone, factions: renderFactions, pursuits: renderPursuits})[tab](v);
 }
@@ -256,7 +299,18 @@ function renderHeader() {
 
 document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => { tab = b.dataset.tab; if (S) render(); }));
 
+async function loadLoot() {
+  try {
+    const r = await fetch("loot.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    const next = await r.json();
+    const changed = !L || next.synced !== L.synced;
+    L = next;
+    if (changed && S && tab === "loot") render();
+  } catch (e) {}
+}
 async function load() {
+  loadLoot();
   try {
     const r = await fetch("snapshot.json?t=" + Date.now(), {cache: "no-store"});
     if (!r.ok) throw new Error(r.status);

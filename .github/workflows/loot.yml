@@ -1,0 +1,37 @@
+name: Sync party loot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: loot-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the loot doc as text
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/loot.txt" \
+            "https://docs.google.com/document/d/1WofYpmAsvISO5MQIhunkDRPJr1FTS5hbiMpT5pMD_Oc/export?format=txt"
+          if grep -qi "<html" "$RUNNER_TEMP/loot.txt"; then
+            echo "Google returned a page, not the doc. Is it still shared as 'Anyone with the link'?" >&2
+            exit 1
+          fi
+      - name: Build loot.json
+        run: python3 -I tools/build_loot.py "$RUNNER_TEMP/loot.txt" loot.json
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- loot.json; then echo "No change"; exit 0; fi
+          git config user.name "war-table-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add loot.json
+          git commit -m "Sync party loot"
+          git push

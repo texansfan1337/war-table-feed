@@ -1,0 +1,309 @@
+{
+  "source": "Song of Sundering Party Loot List",
+  "synced": "2026-12-21T22:22:08Z",
+  "coins": {
+    "pp": 3,
+    "gp": 1557,
+    "sp": 132,
+    "cp": 170
+  },
+  "purseGp": 1601.9,
+  "knownGoodsGp": 150.0,
+  "categories": [
+    {
+      "id": "stone",
+      "name": "Magistone"
+    },
+    {
+      "id": "magic",
+      "name": "Magic items"
+    },
+    {
+      "id": "cons",
+      "name": "Potions & consumables"
+    },
+    {
+      "id": "val",
+      "name": "Gems & valuables"
+    },
+    {
+      "id": "goods",
+      "name": "Goods, curiosities & papers"
+    }
+  ],
+  "items": [
+    {
+      "name": "Amethyst pendant",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "val"
+    },
+    {
+      "name": "Ruby ring",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "val"
+    },
+    {
+      "name": "Runed shackles of magidampening",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Small coin of a sun encircled by hands",
+      "qty": "1",
+      "value": null,
+      "note": "Ivory on black; house morvane",
+      "cat": "val"
+    },
+    {
+      "name": "Pure magistone dust",
+      "qty": "8 oz",
+      "value": null,
+      "note": "Unsure whether refined",
+      "cat": "stone"
+    },
+    {
+      "name": "Crystalline skull",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "Brightfire Magistone relic",
+      "qty": "1",
+      "value": null,
+      "note": "It's extruding energy instead of pulling energy inward, which is what magistone relics tend to do",
+      "cat": "stone"
+    },
+    {
+      "name": "Potion of Diminution",
+      "qty": "1",
+      "value": null,
+      "note": "Reduces size for 1d4 hours",
+      "cat": "cons"
+    },
+    {
+      "name": "Magistone chunk",
+      "qty": "1",
+      "value": 50.0,
+      "note": "Crimson (Bloodshard) Crystal",
+      "cat": "stone"
+    },
+    {
+      "name": "Spent magistone shard",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "stone"
+    },
+    {
+      "name": "Crystalized dust",
+      "qty": "2 oz",
+      "value": null,
+      "note": "Magistone residue, Alec will roll to see how much is useable when its used",
+      "cat": "stone"
+    },
+    {
+      "name": "Nullstone",
+      "qty": "1½",
+      "value": 75.0,
+      "note": "50 gp apiece",
+      "cat": "stone"
+    },
+    {
+      "name": "Liquor good for medicinal/recreational",
+      "qty": "1",
+      "value": null,
+      "note": "Carried by Jasper; enough for 30 days",
+      "cat": "cons"
+    },
+    {
+      "name": "Tan bag of tricks",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Mote of anti-false god energy",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "stone"
+    },
+    {
+      "name": "Green magistone",
+      "qty": "40 charges",
+      "value": null,
+      "note": "Of which 6 were effected with the bloodstone",
+      "cat": "stone"
+    },
+    {
+      "name": "Potion of Storm Giant's Strength",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "cons"
+    },
+    {
+      "name": "Assayer's eye",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Goggles of the Night",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Immovable Rod",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Pearl of Power",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Wand of Magic Missiles",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Rations",
+      "qty": "Large",
+      "value": null,
+      "note": "Beef",
+      "cat": "cons"
+    },
+    {
+      "name": "High quality hides",
+      "qty": "5",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "High quality lamb wool",
+      "qty": "2 spools",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "Papers on magistone effects on animal husbandry",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "Pell's thoughts",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "“Scorpion's Venom”",
+      "qty": "1 liter",
+      "value": null,
+      "note": "",
+      "cat": "cons"
+    },
+    {
+      "name": "Gunpowder",
+      "qty": "2 × 5lb barrels",
+      "value": null,
+      "note": "In Carver's bag of holding",
+      "cat": "cons"
+    },
+    {
+      "name": "Magistone charges",
+      "qty": "2",
+      "value": null,
+      "note": "",
+      "cat": "stone"
+    },
+    {
+      "name": "Necklace of adaptation",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Trident of fish command",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Water breathing seaweed",
+      "qty": "6",
+      "value": null,
+      "note": "1 minute each",
+      "cat": "cons"
+    },
+    {
+      "name": "Wand of binding",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Agates",
+      "qty": "3",
+      "value": 15.0,
+      "note": "5 gp apiece",
+      "cat": "val"
+    },
+    {
+      "name": "Ruby",
+      "qty": "1",
+      "value": 10.0,
+      "note": "",
+      "cat": "val"
+    },
+    {
+      "name": "Suspiciously normal rock",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "Gloves of enthusiastic handshaking",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "magic"
+    },
+    {
+      "name": "Favor from the dockworkers",
+      "qty": "1",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    }
+  ]
+}

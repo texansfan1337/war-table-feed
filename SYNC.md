@@ -16,3 +16,7 @@ The Discord bot polls `snapshot.json` in this repo every 5 minutes. This is how 
 ## Maps
 
 `maps/` holds copies of the campaign's map pages, shown on the player board's Maps tab (`MAPS` list in `index.html`). When a map artifact changes, copy the new page over its file here (and into the War Table) so the copies don't go stale, then run `python3 tools/stamp_maps.py` and commit `index.html` too. The stamp adds a content hash to the map link; without it, browsers keep showing the old map. The hourly sync never touches `maps/`.
+
+## Loot
+
+The Loot tab reads `loot.json`. A GitHub Action (`.github/workflows/loot.yml`) runs every 15 minutes. It downloads the party loot Google Doc as text and rebuilds `loot.json` with `tools/build_loot.py`, committing only when something changed. The doc must stay shared as "Anyone with the link can view". Write one item per line. A line listing platinum/gold/silver/copper is the purse, and a heading line such as `Magic items:` puts the lines under it in that category. Without a heading, the parser sorts items by keyword. The Claude sync never touches `loot.json`. To sync right away, run the workflow from the repo's Actions tab ("Run workflow").

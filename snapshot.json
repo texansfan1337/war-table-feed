@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T18:01:11Z",
+  "generated": "2026-12-22T05:24:07Z",
   "warTableUrl": "https://texansfan1337.github.io/war-table-feed/",
   "calendar": {
-    "label": "30 Kythorn 1487 DR (night)",
+    "label": "1 Flamerule 1487 DR (evening)",
     "year": 1487,
-    "month": "Kythorn",
-    "day": 30,
+    "month": "Flamerule",
+    "day": 1,
     "fest": null,
-    "nextSession": 34
+    "nextSession": 35
   },
   "regions": {
     "longsaddle": "Longsaddle & Griffon's Nest",
@@ -193,7 +193,7 @@
       "factions": [],
       "stakes": "Five cultists in the cave below Secumber stabbed themselves to feed a statue, releasing the Unlit. The party destroyed it and kept the green mote it left. Handout: The Quiet Codex — The First Verse (Of Noise).",
       "lead": "The lead cultist's pamphlet ends: 'The world will not end. It will exhale.' A sixth man had the Covenant's mark behind his left ear and the first chapter of a credo. The green mote was shown to a Pale Lodge Herald, 25 Kythorn (see Salt Fire). Per Virel, 27 Kythorn: the mote is true Titan essence. In the Aetherfold the Covenant operates as the Silicant Council. Varric Morvain has lived thousands of years, worships the Pale Regent, and is the greatest threat on this plane. Mass gatherings of faith can raise a Titan echo or open a rift to the Aetherfold. Crimson Magistone does not occur naturally; it is corrupted green \"life stone\".",
-      "lastSession": 29
+      "lastSession": 34
     },
     {
       "id": "creeds-ask",
@@ -289,8 +289,8 @@
       ],
       "factions": [],
       "stakes": "The twins own the former Marrowgate Salon on Blacklake and plan to open a tavern and inn. Per Osric Tolliver: seven owners in nine years, 'a room that never feels empty', furnishings stay put.",
-      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal. 30 Kythorn: crown molding approved. Dance floor was refinished, not replaced; Gustav demanded new boards at cost from Varner's Woodworks. Sommelier candidates: Aurelien Dask (Beached Leviathan), Gerta Hollowell (Eastgate Groves). Stage manager candidates: Iolo Pentreath, Wesna Copperkettle. Per a former Moonstone Mask stagehand: Madame Doln has blacklisted Iolo and will act against anyone who hires him. Gustav plans to handle security hiring himself.",
-      "lastSession": 33
+      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal. 30 Kythorn: crown molding approved. Dance floor was refinished, not replaced; Gustav demanded new boards at cost from Varner's Woodworks. Sommelier candidates: Aurelien Dask (Beached Leviathan), Gerta Hollowell (Eastgate Groves). Stage manager candidates: Iolo Pentreath, Wesna Copperkettle. Per a former Moonstone Mask stagehand: Madame Doln has blacklisted Iolo and will act against anyone who hires him. Gustav plans to handle security hiring himself. 1 Flamerule: Lisbeth is negotiating Belnor Firemaw's contract. The Flagon will host interviews for Carver's facility alongside its talent search; date to be decided.",
+      "lastSession": 34
     },
     {
       "id": "crag-frame",
@@ -319,8 +319,8 @@
       ],
       "factions": [],
       "stakes": "Varsen and Onotaro each carry a Good Neighbor coin, given with talk of gatherings and teachings in the Moonshaes.",
-      "lead": "Per Virel: the coin's sun lines up with House Morvain's seal (a rising sun ringed by a thousand hands) on a City of Shade document. He warns that large gatherings of faith can be misused. 30 Kythorn: heralds in white across Neverwinter are handing out coins and inviting people to Rogarshein, Moonshae Isles, for \"the meeting of the Good Neighbors\".",
-      "lastSession": 33
+      "lead": "Per Virel: the coin's sun lines up with House Morvain's seal (a rising sun ringed by a thousand hands) on a City of Shade document. He warns that large gatherings of faith can be misused. 30 Kythorn: heralds in white across Neverwinter are handing out coins and inviting people to Rogarshein, Moonshae Isles, for \"the meeting of the Good Neighbors\". The meeting on Norland is in about a month.",
+      "lastSession": 34
     },
     {
       "id": "green-harvest",
@@ -352,8 +352,8 @@
         "pale-lodge"
       ],
       "stakes": "Find the Pale Lodge's missing Pursuant near Norfinn Lake. Payment: one question, one true answer.",
-      "lead": "Per Virel, 27 Kythorn: the Lodge adherent is missing on Norland; villagers report effigies washing ashore and a god they don't know. Per Virel, the effigies are for the Pale Regent. On completion, Carver is introduced to a soul-splitting teacher.",
-      "lastSession": 29
+      "lead": "Per Virel, 27 Kythorn: the Lodge adherent is missing on Norland; villagers report effigies washing ashore and a god they don't know. Per Virel, the effigies are for the Pale Regent. On completion, Carver is introduced to a soul-splitting teacher. 1 Flamerule: Norland is the party's first stop in the Moonshaes.",
+      "lastSession": 34
     },
     {
       "id": "griffon-tithe",
@@ -384,8 +384,8 @@
       ],
       "factions": [],
       "stakes": "Daunt inherited Gull Rock from his great-aunt, Lady Odile Daunt. The harbor court condemned it last year, and the city still taxes it quarterly. Per Daunt: creatures attack anyone trying to remove them, there are mists, and dockworkers hear screams. Locals call it the Grey Maiden of Gull Rock. Reward: the island for 1 gp once it is certified safe.",
-      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days. 30 Kythorn, per harbor gossip: howls and screams on full moons and foggy nights; dozens of sea creatures ashore, acting erratically, sometimes attacking; visitors feel watched; a gray maiden seen on the north side. Formerly cheap extended-stay lodging for journeymen.",
-      "lastSession": 33
+      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days. 30 Kythorn, per harbor gossip: howls and screams on full moons and foggy nights; dozens of sea creatures ashore, acting erratically, sometimes attacking; visitors feel watched; a gray maiden seen on the north side. Formerly cheap extended-stay lodging for journeymen. 1 Flamerule: six-seat boat rented for all of 2 Flamerule (5 sp, Neverwinter Excursion Company). No boatman.",
+      "lastSession": 34
     },
     {
       "id": "hans-amplifier",
@@ -447,8 +447,8 @@
       ],
       "factions": [],
       "stakes": "Darion & Vasse ships Longsaddle's stone to an unnamed destination. Harwick named Facility 6 and said Althin Vaross is likely running research there.",
-      "lead": "Manifests at Lisbeth Crane's factor office read 'hold for onward — F6'. The party believes Harwick meant the mountains of Moray.",
-      "lastSession": 26
+      "lead": "Manifests at Lisbeth Crane's factor office read 'hold for onward — F6'. The party believes Harwick meant the mountains of Moray. 1 Flamerule: per the Hillsfar letter, stock reaches the Hillsfar works by the Moray route, and \"Researcher V.\" is supplying pilots. About a third of the stone supply still moves, from at least five other sites. Kael's people will hit any on neutral ground and write to Baldur's Gate. The party plans to go to Moray after Norland.",
+      "lastSession": 34
     },
     {
       "id": "hush",
@@ -531,8 +531,8 @@
         "emberwatch"
       ],
       "stakes": "The Emberwatch has a hearth in Neverwinter. Handout: Emberwatch Field Ledger.",
-      "lead": "29 Kythorn, night: a spark from Ashhand: \"Back on the 1st at dawn. Keep a room with a lock and nobody in it. News of the war, word from the Isles, and something for Carver.\"",
-      "lastSession": 32
+      "lead": "29 Kythorn, night: a spark from Ashhand: \"Back on the 1st at dawn. Keep a room with a lock and nobody in it. News of the war, word from the Isles, and something for Carver.\" 1 Flamerule: Ashhand briefed the party at the Rail. He leaves Neverwinter around 4 Flamerule, following word of the Veiled King in the east. Sergeant Gage and about six commandos are with the Brightwood resistance in Cormanthor.",
+      "lastSession": 34
     },
     {
       "id": "ninth-life",
@@ -561,8 +561,8 @@
       ],
       "factions": [],
       "stakes": "An officer was reporting the attack to King Darius by mirror when the party broke in. Bound, gagged and carried off in the Lamprey.",
-      "lead": "28 Kythorn: in the party's custody. 28 Kythorn, about 11 am: handed to a Neverwinter guard at the Lamprey's warehouse; a jailer was sent for.",
-      "lastSession": 31
+      "lead": "28 Kythorn: in the party's custody. 28 Kythorn, about 11 am: handed to a Neverwinter guard at the Lamprey's warehouse; a jailer was sent for. 1 Flamerule: Kael will arrange for Ashhand to question her.",
+      "lastSession": 34
     },
     {
       "id": "onotaro-hat",
@@ -681,7 +681,7 @@
       "id": "proving",
       "title": "The Proving",
       "category": "request",
-      "status": "active",
+      "status": "resolved",
       "region": "neverwinter",
       "giver": "Cass Stormrider",
       "owners": [
@@ -690,8 +690,8 @@
       ],
       "factions": [],
       "stakes": "Monthly Problem from the Vaelcrest Collegium; shops compete. Flamerule's Problem (Carver saw it early, asked to destroy the copy): a device to quickly put out Crown fire ships, usable by someone who is not resonant.",
-      "lead": "Opens 1 Flamerule. Carver plans to enter with elemental Magistone; Headmaster Gambling showed him the Problem early. Carver and Edrion agreed to share findings once the Proving is over. 28 Kythorn: Carver and Jasper began a device using the enhanced water Magistone from Tarn Suldaver; rough design done, more research needed before the first test. 30 Kythorn: device finished. Entry: Carver and Associates, 1 Flamerule, 4 PM, at the Rim. Must explain the device, then talk another person through using it. Jasper is on Carver's team. Onotaro used it successfully in practice.",
-      "lastSession": 33
+      "lead": "Opens 1 Flamerule. Carver plans to enter with elemental Magistone; Headmaster Gambling showed him the Problem early. Carver and Edrion agreed to share findings once the Proving is over. 28 Kythorn: Carver and Jasper began a device using the enhanced water Magistone from Tarn Suldaver; rough design done, more research needed before the first test. 30 Kythorn: device finished. Entry: Carver and Associates, 1 Flamerule, 4 PM, at the Rim. Must explain the device, then talk another person through using it. Jasper is on Carver's team. Onotaro used it successfully in practice. 1 Flamerule: won. Volunteer Timothy put out the ship with the Compressed Aetherized Fire Extinguisher, fired from a cannon. Prize: 1,500 gp Collegium research grant; name recorded in the open ledger.",
+      "lastSession": 34
     },
     {
       "id": "talfir",
@@ -741,8 +741,8 @@
         "pale-lodge"
       ],
       "stakes": "Per the Lodge, false-god blight has settled on Neverwinter. Salt Fire reveals and tracks it. Use it in unusual places and report back.",
-      "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending).",
-      "lastSession": 29
+      "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending). 1 Flamerule: a coal soaked in Salt Fire residue for a few days lets two users speak at a distance. Carver asked Ashhand for a steady supply within days.",
+      "lastSession": 34
     },
     {
       "id": "ninth-bulkhead",
@@ -840,8 +840,8 @@
       ],
       "factions": [],
       "stakes": "House Ashvain vanished from its Starmantle estate in 1484 DR with no bodies, struggle or arcane trace. Handout: Ashvain Concordance.",
-      "lead": "Per Harwick: Adrion and Selise were being sent to Facility 6 when he last heard; plans may have changed. Per King Darius, 28 Kythorn (by scrying mirror): \"Your brother and sister ask after you… Your mother asks about you all the time.\" \"Adrion and Selise send you their best.\" 29 Kythorn, per tarot reader Nan Corvelle. To Gustav: a mother at a window asking the same question every day, and a reunion of three cups, the third a girl's (Gustav insists there are four). To Hans: a brother singing in his key, lost and still waiting for an answer.",
-      "lastSession": 32
+      "lead": "Per Harwick: Adrion and Selise were being sent to Facility 6 when he last heard; plans may have changed. Per King Darius, 28 Kythorn (by scrying mirror): \"Your brother and sister ask after you… Your mother asks about you all the time.\" \"Adrion and Selise send you their best.\" 29 Kythorn, per tarot reader Nan Corvelle. To Gustav: a mother at a window asking the same question every day, and a reunion of three cups, the third a girl's (Gustav insists there are four). To Hans: a brother singing in his key, lost and still waiting for an answer. 1 Flamerule, per Ashhand: Selise was shipped from Baldur's Gate and is almost certainly on Moray. Adrion was not with her.",
+      "lastSession": 34
     },
     {
       "id": "varsens-voice",
@@ -855,8 +855,8 @@
       ],
       "factions": [],
       "stakes": "Brenna and Brunna borrowed 700 gp from Marrowmont's Table to buy two prospecting claims from Neverwinter Survey. They agreed to weekly payments and made none.",
-      "lead": "Per Bracken Tull's file: claims near the Bukhara Spires in central Gwyneth (Moonshaes), and near Kagar, a large village in the southeast of House Amcathra's lands on the Eastern Kingdoms border, by the Golden Plains. The sisters left Neverwinter about a month ago. Per Edrion: his people are looking. Per Tabaxi merchants in the Bazaar: the sisters' mother went missing searching for her husband. 29 Kythorn, per Nan Corvelle: \"A woman with your jaw, across the water, near a stone that shouldn't be there.\"",
-      "lastSession": 32
+      "lead": "Per Bracken Tull's file: claims near the Bukhara Spires in central Gwyneth (Moonshaes), and near Kagar, a large village in the southeast of House Amcathra's lands on the Eastern Kingdoms border, by the Golden Plains. The sisters left Neverwinter about a month ago. Per Edrion: his people are looking. Per Tabaxi merchants in the Bazaar: the sisters' mother went missing searching for her husband. 29 Kythorn, per Nan Corvelle: \"A woman with your jaw, across the water, near a stone that shouldn't be there.\" 1 Flamerule: Creed is having Stormweather's agents look for the sisters throughout the Moonshaes. He will pass on what they find.",
+      "lastSession": 34
     },
     {
       "id": "onotaro-lost",
@@ -870,8 +870,8 @@
       ],
       "factions": [],
       "stakes": "Onotaro has no memory of his life before Strike Team Four.",
-      "lead": "27 Kythorn: the hadozee is Huntmaster Virel of the West, one of four Huntmasters. Per Virel: they both come from the Aetherfold; Onotaro's role is \"much greater than a mere spelljammer\"; who he was is not Virel's to tell. Huntmaster Krayt of the East will tell him, and the party will meet Krayt soon. 29 Kythorn, per Nan Corvelle: something buried in sand is being dug up, and \"it'll know your name before you do.\"",
-      "lastSession": 32
+      "lead": "27 Kythorn: the hadozee is Huntmaster Virel of the West, one of four Huntmasters. Per Virel: they both come from the Aetherfold; Onotaro's role is \"much greater than a mere spelljammer\"; who he was is not Virel's to tell. Huntmaster Krayt of the East will tell him, and the party will meet Krayt soon. 29 Kythorn, per Nan Corvelle: something buried in sand is being dug up, and \"it'll know your name before you do.\" The Lodge member missing on Norland may know more about who he was.",
+      "lastSession": 34
     },
     {
       "id": "miners-guild-won",
@@ -904,6 +904,194 @@
       "stakes": "Won at Ring the Anvil. Ysolde will forge one weapon of Gustav's choice from a cannon taken off a Crown ship (+1 weapon). Her labor is half rate for Gustav for life; materials at market rate.",
       "lead": "+1 half plate made for Gustav, 30 Kythorn. Half-rate labor for life still stands.",
       "lastSession": 33
+    },
+    {
+      "id": "passage-moonshaes",
+      "title": "Passage to the Moonshaes",
+      "category": "main",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Captain Kael Vaelcrest",
+      "owners": [
+        "party"
+      ],
+      "factions": [
+        "house-vaelcrest"
+      ],
+      "stakes": "Kael lent the party the Blackwake Concord. Crew and first mate not included.",
+      "lead": "Sails 4 Flamerule; about half a month to Norland, then Moray. Kael is asking the dockworkers for supplies at cost. Belnor Firemaw offered the first mate's post; answer due 2 Flamerule.",
+      "lastSession": 34
+    },
+    {
+      "id": "norland-dark",
+      "title": "Norland Gone Dark",
+      "category": "main",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Creed Crimson",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "The Stormmoot chose Hrothvar Skeld, who closed Norland to the mainland and Stormweather. No word since.",
+      "lead": "Per fishermen, unconfirmed: otherworldly beasts, holes in the sky, steadings empty with doors barred from inside. A Stormweather cutter was turned away. Eirik Thorsen has stopped writing to Kael.",
+      "lastSession": 34
+    },
+    {
+      "id": "neriths-hold",
+      "title": "Nerith's Hold",
+      "category": "side",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Creed Crimson, for Lord Stormweather",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "The water genasi ask for help. Without them, Stormweather's pilots can't read the water.",
+      "lead": "Currents shifted, tide-magic failing, deep creatures driven to the surface. Two ships ran aground on charted water last month. Location not given.",
+      "lastSession": 34
+    },
+    {
+      "id": "sea-worm",
+      "title": "The Sea Worm",
+      "category": "side",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Creed Crimson, for Lord Stormweather",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "Garland Morrow's raids stop Stormweather building ships.",
+      "lead": "Based in the Iron Keep. Hit the repair yards twice in a month, in fog.",
+      "lastSession": 34
+    },
+    {
+      "id": "hillsfar-works",
+      "title": "The Hillsfar Works",
+      "category": "personal",
+      "status": "active",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "carver"
+      ],
+      "factions": [],
+      "stakes": "Ostric Vanteel now runs the Crown's Radiant Frame project at Hillsfar, without Carver's safeguards. He plans to demand smiths from Carver's kin under the Dragonspine. Handout: The Hillsfar Letter.",
+      "lead": "Six Frames at a time by Eleasis. Haldevar holds the passes above Carver's kin.",
+      "lastSession": 34
+    },
+    {
+      "id": "lithos-authority",
+      "title": "The Lithos Authority",
+      "category": "personal",
+      "status": "active",
+      "region": "neverwinter",
+      "giver": "",
+      "owners": [
+        "carver",
+        "jasper"
+      ],
+      "factions": [],
+      "stakes": "A facility to study elemental Magistone and build Radiant Frames. Funding: 1,500 gp grant.",
+      "lead": "Announced at the Proving, 1 Flamerule. No site yet. Applications go through Hans. Interviews at the Flaunty Flagon, date to be decided.",
+      "lastSession": 34
+    },
+    {
+      "id": "edrion-recovery",
+      "title": "Lord Edrion's Recovery",
+      "category": "request",
+      "status": "active",
+      "region": "neverwinter",
+      "giver": "",
+      "owners": [
+        "carver"
+      ],
+      "factions": [
+        "house-vaelcrest"
+      ],
+      "stakes": "Lord Edrion is gravely wounded and healing magic isn't taking. The healers' early theory is long Magistone exposure.",
+      "lead": "Carver gave Kael a green Magistone for Edrion to keep on him. Kael will report on symptoms and tell no one.",
+      "lastSession": 34
+    },
+    {
+      "id": "llewellyn",
+      "title": "A Conversation in Llewellyn",
+      "category": "personal",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "",
+      "owners": [
+        "hans"
+      ],
+      "factions": [],
+      "stakes": "Hans wants to speak to Anise in person.",
+      "lead": "She is in Llewellyn, southern Alaron. Planned for the end of the trip.",
+      "lastSession": 34
+    },
+    {
+      "id": "waterdeep-vote",
+      "title": "The Vote in Waterdeep",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "The Council of Nine votes on fealty to King Darius. Six of nine decide it.",
+      "lead": "Expected within months.",
+      "lastSession": 34
+    },
+    {
+      "id": "amcathra-heads",
+      "title": "Amcathra's Three Heads",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "House Amcathra has been told to swear fealty.",
+      "lead": "Emir Tariq refuses and asks loyal allies to find him. Lady Sahiran is said to have privately assured Darius. The Sheikh's position is unknown.",
+      "lastSession": 34
+    },
+    {
+      "id": "kneeling-courts",
+      "title": "The Kneeling Courts",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand; Creed Crimson",
+      "owners": [
+        "party",
+        "varsen"
+      ],
+      "factions": [
+        "house-crimson"
+      ],
+      "stakes": "Rennic Haldevar rules the Crimson lands from the Citadel of the Raven. Suspected loyalists must renounce House Crimson in public every tenday.",
+      "lead": "Those who refuse go to the Citadel's cells. Crimson soldiers' families are held hostage. Creed asked Varsen to deal with Haldevar.",
+      "lastSession": 34
+    },
+    {
+      "id": "hidden-city",
+      "title": "The Hidden City",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "Lady Avelyn Brightwood and her three children lead a resistance in Cormanthor.",
+      "lead": "They have hidden Myth Drannor from the Crown. Sergeant Gage is with them.",
+      "lastSession": 34
     }
   ],
   "pursuits": [
@@ -1202,14 +1390,17 @@
       "teacher": "Carver"
     }
   ],
-  "changesTitle": "After Session 33",
+  "changesTitle": "After Session 34",
   "changes": [
-    "The Proving: device finished; Carver and Associates present 1 Flamerule, 4 PM, at the Rim",
-    "Updated: The Flaunty Flagon (floors being replaced; sommelier and stage manager candidates)",
-    "Updated: Gull Rock (harbor gossip)",
-    "Updated: The Good Neighbor (heralds in Neverwinter, gathering at Rogarshein)",
-    "Resolved: Ysolde Varga's Commission (+1 half plate for Gustav)",
-    "The date is now 30 Kythorn 1487 DR (night)"
+    "Resolved: The Proving (won; 1,500 gp Collegium grant)",
+    "New: Passage to the Moonshaes (the Blackwake Concord sails 4 Flamerule)",
+    "New: Norland Gone Dark, Nerith's Hold, The Sea Worm",
+    "New: The Hillsfar Works, The Lithos Authority",
+    "New: Lord Edrion's Recovery, A Conversation in Llewellyn",
+    "Rumored: The Vote in Waterdeep, Amcathra's Three Heads, The Kneeling Courts, The Hidden City",
+    "Updated: The Vanished House, Varsen's Sisters, Facility 6",
+    "Updated: Gull Rock (boat rented for 2 Flamerule), The Flaunty Flagon, Salt Fire",
+    "The date is now 1 Flamerule 1487 DR (evening)"
   ],
-  "changesId": "c99517cfd182"
+  "changesId": "6c3de55886c1"
 }

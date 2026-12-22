@@ -86,6 +86,21 @@
   ],
   "quests": [
     {
+      "id": "llewellyn",
+      "title": "A Conversation in Llewellyn",
+      "category": "personal",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "",
+      "owners": [
+        "hans"
+      ],
+      "factions": [],
+      "stakes": "Hans wants to speak to Anise in person.",
+      "lead": "She is in Llewellyn, southern Alaron. Planned for the end of the trip.",
+      "lastSession": 34
+    },
+    {
       "id": "collegium-lecture",
       "title": "A Lecture at the Collegium",
       "category": "personal",
@@ -99,6 +114,21 @@
       "stakes": "The Headmaster asked Carver to give his students a guest lecture.",
       "lead": "Agreed, for after the blockade breaks. The Headmaster will find Carver at the Rail.",
       "lastSession": 29
+    },
+    {
+      "id": "amcathra-heads",
+      "title": "Amcathra's Three Heads",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "House Amcathra has been told to swear fealty.",
+      "lead": "Emir Tariq refuses and asks loyal allies to find him. Lady Sahiran is said to have privately assured Darius. The Sheikh's position is unknown.",
+      "lastSession": 34
     },
     {
       "id": "castle-never",
@@ -436,6 +466,36 @@
       "lastSession": 29
     },
     {
+      "id": "hidden-city",
+      "title": "The Hidden City",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "Lady Avelyn Brightwood and her three children lead a resistance in Cormanthor.",
+      "lead": "They have hidden Myth Drannor from the Crown. Sergeant Gage is with them.",
+      "lastSession": 34
+    },
+    {
+      "id": "hillsfar-works",
+      "title": "The Hillsfar Works",
+      "category": "personal",
+      "status": "active",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "carver"
+      ],
+      "factions": [],
+      "stakes": "Ostric Vanteel now runs the Crown's Radiant Frame project at Hillsfar, without Carver's safeguards. He plans to demand smiths from Carver's kin under the Dragonspine. Handout: The Hillsfar Letter.",
+      "lead": "Six Frames at a time by Eleasis. Haldevar holds the passes above Carver's kin.",
+      "lastSession": 34
+    },
+    {
       "id": "f6-manifests",
       "title": "Hold for Onward: Facility 6",
       "category": "main",
@@ -466,6 +526,24 @@
       "stakes": "Nine people vanished from the Lower City.",
       "lead": "Banderhobbs killed. The Flaming Fist paid.",
       "lastSession": 17
+    },
+    {
+      "id": "kneeling-courts",
+      "title": "The Kneeling Courts",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand; Creed Crimson",
+      "owners": [
+        "party",
+        "varsen"
+      ],
+      "factions": [
+        "house-crimson"
+      ],
+      "stakes": "Rennic Haldevar rules the Crimson lands from the Citadel of the Raven. Suspected loyalists must renounce House Crimson in public every tenday.",
+      "lead": "Those who refuse go to the Citadel's cells. Crimson soldiers' families are held hostage. Creed asked Varsen to deal with Haldevar.",
+      "lastSession": 34
     },
     {
       "id": "lamprey",
@@ -500,6 +578,22 @@
       "lastSession": 29
     },
     {
+      "id": "lithos-authority",
+      "title": "The Lithos Authority",
+      "category": "personal",
+      "status": "active",
+      "region": "neverwinter",
+      "giver": "",
+      "owners": [
+        "carver",
+        "jasper"
+      ],
+      "factions": [],
+      "stakes": "A facility to study elemental Magistone and build Radiant Frames. Funding: 1,500 gp grant.",
+      "lead": "Announced at the Proving, 1 Flamerule. No site yet. Applications go through Hans. Interviews at the Flaunty Flagon, date to be decided.",
+      "lastSession": 34
+    },
+    {
       "id": "longsaddle-charter",
       "title": "The Longsaddle Charter",
       "category": "faction",
@@ -516,6 +610,38 @@
       "stakes": "House Vaelcrest wanted Griffon's Nest; Longsaddle wanted wages, protection and a say in its future.",
       "lead": "Charter signed at Feldryn's.",
       "lastSession": 26
+    },
+    {
+      "id": "edrion-recovery",
+      "title": "Lord Edrion's Recovery",
+      "category": "request",
+      "status": "active",
+      "region": "neverwinter",
+      "giver": "",
+      "owners": [
+        "carver"
+      ],
+      "factions": [
+        "house-vaelcrest"
+      ],
+      "stakes": "Lord Edrion is gravely wounded and healing magic isn't taking. The healers' early theory is long Magistone exposure.",
+      "lead": "Carver gave Kael a green Magistone for Edrion to keep on him. Kael will report on symptoms and tell no one.",
+      "lastSession": 34
+    },
+    {
+      "id": "neriths-hold",
+      "title": "Nerith's Hold",
+      "category": "side",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Creed Crimson, for Lord Stormweather",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "The water genasi ask for help. Without them, Stormweather's pilots can't read the water.",
+      "lead": "Currents shifted, tide-magic failing, deep creatures driven to the surface. Two ships ran aground on charted water last month. Location not given.",
+      "lastSession": 34
     },
     {
       "id": "neverwinter-hearth",
@@ -548,6 +674,21 @@
       "stakes": "A sealed house of Bast.",
       "lead": "The Ninth Life recovered from the Reliquary of Bast.",
       "lastSession": 15
+    },
+    {
+      "id": "norland-dark",
+      "title": "Norland Gone Dark",
+      "category": "main",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Creed Crimson",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "The Stormmoot chose Hrothvar Skeld, who closed Norland to the mainland and Stormweather. No word since.",
+      "lead": "Per fishermen, unconfirmed: otherworldly beasts, holes in the sky, steadings empty with doors barred from inside. A Stormweather cutter was turned away. Eirik Thorsen has stopped writing to Kael.",
+      "lastSession": 34
     },
     {
       "id": "patience-prisoner",
@@ -663,6 +804,23 @@
       "lastSession": 28
     },
     {
+      "id": "passage-moonshaes",
+      "title": "Passage to the Moonshaes",
+      "category": "main",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Captain Kael Vaelcrest",
+      "owners": [
+        "party"
+      ],
+      "factions": [
+        "house-vaelcrest"
+      ],
+      "stakes": "Kael lent the party the Blackwake Concord. Crew and first mate not included.",
+      "lead": "Sails 4 Flamerule; about half a month to Norland, then Moray. Kael is asking the dockworkers for supplies at cost. Belnor Firemaw offered the first mate's post; answer due 2 Flamerule.",
+      "lastSession": 34
+    },
+    {
       "id": "pit-or-purse",
       "title": "Pit or Purse",
       "category": "personal",
@@ -742,6 +900,21 @@
       ],
       "stakes": "Per the Lodge, false-god blight has settled on Neverwinter. Salt Fire reveals and tracks it. Use it in unusual places and report back.",
       "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending). 1 Flamerule: a coal soaked in Salt Fire residue for a few days lets two users speak at a distance. Carver asked Ashhand for a steady supply within days.",
+      "lastSession": 34
+    },
+    {
+      "id": "sea-worm",
+      "title": "The Sea Worm",
+      "category": "side",
+      "status": "active",
+      "region": "moonshae",
+      "giver": "Creed Crimson, for Lord Stormweather",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "Garland Morrow's raids stop Stormweather building ships.",
+      "lead": "Based in the Iron Keep. Hit the repair yards twice in a month, in fog.",
       "lastSession": 34
     },
     {
@@ -859,6 +1032,21 @@
       "lastSession": 34
     },
     {
+      "id": "waterdeep-vote",
+      "title": "The Vote in Waterdeep",
+      "category": "main",
+      "status": "rumored",
+      "region": "",
+      "giver": "Ashhand",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "The Council of Nine votes on fealty to King Darius. Six of nine decide it.",
+      "lead": "Expected within months.",
+      "lastSession": 34
+    },
+    {
       "id": "onotaro-lost",
       "title": "What Onotaro Lost",
       "category": "personal",
@@ -904,194 +1092,6 @@
       "stakes": "Won at Ring the Anvil. Ysolde will forge one weapon of Gustav's choice from a cannon taken off a Crown ship (+1 weapon). Her labor is half rate for Gustav for life; materials at market rate.",
       "lead": "+1 half plate made for Gustav, 30 Kythorn. Half-rate labor for life still stands.",
       "lastSession": 33
-    },
-    {
-      "id": "passage-moonshaes",
-      "title": "Passage to the Moonshaes",
-      "category": "main",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "Captain Kael Vaelcrest",
-      "owners": [
-        "party"
-      ],
-      "factions": [
-        "house-vaelcrest"
-      ],
-      "stakes": "Kael lent the party the Blackwake Concord. Crew and first mate not included.",
-      "lead": "Sails 4 Flamerule; about half a month to Norland, then Moray. Kael is asking the dockworkers for supplies at cost. Belnor Firemaw offered the first mate's post; answer due 2 Flamerule.",
-      "lastSession": 34
-    },
-    {
-      "id": "norland-dark",
-      "title": "Norland Gone Dark",
-      "category": "main",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "Creed Crimson",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "The Stormmoot chose Hrothvar Skeld, who closed Norland to the mainland and Stormweather. No word since.",
-      "lead": "Per fishermen, unconfirmed: otherworldly beasts, holes in the sky, steadings empty with doors barred from inside. A Stormweather cutter was turned away. Eirik Thorsen has stopped writing to Kael.",
-      "lastSession": 34
-    },
-    {
-      "id": "neriths-hold",
-      "title": "Nerith's Hold",
-      "category": "side",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "Creed Crimson, for Lord Stormweather",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "The water genasi ask for help. Without them, Stormweather's pilots can't read the water.",
-      "lead": "Currents shifted, tide-magic failing, deep creatures driven to the surface. Two ships ran aground on charted water last month. Location not given.",
-      "lastSession": 34
-    },
-    {
-      "id": "sea-worm",
-      "title": "The Sea Worm",
-      "category": "side",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "Creed Crimson, for Lord Stormweather",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Garland Morrow's raids stop Stormweather building ships.",
-      "lead": "Based in the Iron Keep. Hit the repair yards twice in a month, in fog.",
-      "lastSession": 34
-    },
-    {
-      "id": "hillsfar-works",
-      "title": "The Hillsfar Works",
-      "category": "personal",
-      "status": "active",
-      "region": "",
-      "giver": "Ashhand",
-      "owners": [
-        "carver"
-      ],
-      "factions": [],
-      "stakes": "Ostric Vanteel now runs the Crown's Radiant Frame project at Hillsfar, without Carver's safeguards. He plans to demand smiths from Carver's kin under the Dragonspine. Handout: The Hillsfar Letter.",
-      "lead": "Six Frames at a time by Eleasis. Haldevar holds the passes above Carver's kin.",
-      "lastSession": 34
-    },
-    {
-      "id": "lithos-authority",
-      "title": "The Lithos Authority",
-      "category": "personal",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "",
-      "owners": [
-        "carver",
-        "jasper"
-      ],
-      "factions": [],
-      "stakes": "A facility to study elemental Magistone and build Radiant Frames. Funding: 1,500 gp grant.",
-      "lead": "Announced at the Proving, 1 Flamerule. No site yet. Applications go through Hans. Interviews at the Flaunty Flagon, date to be decided.",
-      "lastSession": 34
-    },
-    {
-      "id": "edrion-recovery",
-      "title": "Lord Edrion's Recovery",
-      "category": "request",
-      "status": "active",
-      "region": "neverwinter",
-      "giver": "",
-      "owners": [
-        "carver"
-      ],
-      "factions": [
-        "house-vaelcrest"
-      ],
-      "stakes": "Lord Edrion is gravely wounded and healing magic isn't taking. The healers' early theory is long Magistone exposure.",
-      "lead": "Carver gave Kael a green Magistone for Edrion to keep on him. Kael will report on symptoms and tell no one.",
-      "lastSession": 34
-    },
-    {
-      "id": "llewellyn",
-      "title": "A Conversation in Llewellyn",
-      "category": "personal",
-      "status": "active",
-      "region": "moonshae",
-      "giver": "",
-      "owners": [
-        "hans"
-      ],
-      "factions": [],
-      "stakes": "Hans wants to speak to Anise in person.",
-      "lead": "She is in Llewellyn, southern Alaron. Planned for the end of the trip.",
-      "lastSession": 34
-    },
-    {
-      "id": "waterdeep-vote",
-      "title": "The Vote in Waterdeep",
-      "category": "main",
-      "status": "rumored",
-      "region": "",
-      "giver": "Ashhand",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "The Council of Nine votes on fealty to King Darius. Six of nine decide it.",
-      "lead": "Expected within months.",
-      "lastSession": 34
-    },
-    {
-      "id": "amcathra-heads",
-      "title": "Amcathra's Three Heads",
-      "category": "main",
-      "status": "rumored",
-      "region": "",
-      "giver": "Ashhand",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "House Amcathra has been told to swear fealty.",
-      "lead": "Emir Tariq refuses and asks loyal allies to find him. Lady Sahiran is said to have privately assured Darius. The Sheikh's position is unknown.",
-      "lastSession": 34
-    },
-    {
-      "id": "kneeling-courts",
-      "title": "The Kneeling Courts",
-      "category": "main",
-      "status": "rumored",
-      "region": "",
-      "giver": "Ashhand; Creed Crimson",
-      "owners": [
-        "party",
-        "varsen"
-      ],
-      "factions": [
-        "house-crimson"
-      ],
-      "stakes": "Rennic Haldevar rules the Crimson lands from the Citadel of the Raven. Suspected loyalists must renounce House Crimson in public every tenday.",
-      "lead": "Those who refuse go to the Citadel's cells. Crimson soldiers' families are held hostage. Creed asked Varsen to deal with Haldevar.",
-      "lastSession": 34
-    },
-    {
-      "id": "hidden-city",
-      "title": "The Hidden City",
-      "category": "main",
-      "status": "rumored",
-      "region": "",
-      "giver": "Ashhand",
-      "owners": [
-        "party"
-      ],
-      "factions": [],
-      "stakes": "Lady Avelyn Brightwood and her three children lead a resistance in Cormanthor.",
-      "lead": "They have hidden Myth Drannor from the Crown. Sergeant Gage is with them.",
-      "lastSession": 34
     }
   ],
   "pursuits": [

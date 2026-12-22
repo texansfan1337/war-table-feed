@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T05:24:07Z",
+  "generated": "2026-12-22T05:31:07Z",
   "warTableUrl": "https://texansfan1337.github.io/war-table-feed/",
   "calendar": {
     "label": "1 Flamerule 1487 DR (evening)",
@@ -626,6 +626,21 @@
       ],
       "stakes": "Lord Edrion is gravely wounded and healing magic isn't taking. The healers' early theory is long Magistone exposure.",
       "lead": "Carver gave Kael a green Magistone for Edrion to keep on him. Kael will report on symptoms and tell no one.",
+      "lastSession": 34
+    },
+    {
+      "id": "nest-shipments",
+      "title": "Magistone Shipment: Griffon's Nest",
+      "category": "side",
+      "status": "active",
+      "region": "longsaddle",
+      "giver": "",
+      "owners": [
+        "party"
+      ],
+      "factions": [],
+      "stakes": "A Magistone shipment from Griffon's Nest arrives on the 1st of every month.",
+      "lead": "The 1 Flamerule shipment has not been rolled yet. Next shipment: 1 Eleasis.",
       "lastSession": 34
     },
     {
@@ -1390,17 +1405,9 @@
       "teacher": "Carver"
     }
   ],
-  "changesTitle": "After Session 34",
+  "changesTitle": "Quest added",
   "changes": [
-    "Resolved: The Proving (won; 1,500 gp Collegium grant)",
-    "New: Passage to the Moonshaes (the Blackwake Concord sails 4 Flamerule)",
-    "New: Norland Gone Dark, Nerith's Hold, The Sea Worm",
-    "New: The Hillsfar Works, The Lithos Authority",
-    "New: Lord Edrion's Recovery, A Conversation in Llewellyn",
-    "Rumored: The Vote in Waterdeep, Amcathra's Three Heads, The Kneeling Courts, The Hidden City",
-    "Updated: The Vanished House, Varsen's Sisters, Facility 6",
-    "Updated: Gull Rock (boat rented for 2 Flamerule), The Flaunty Flagon, Salt Fire",
-    "The date is now 1 Flamerule 1487 DR (evening)"
+    "New: Magistone Shipment: Griffon's Nest (arrives on the 1st of each month; Flamerule's shipment still to be rolled)"
   ],
-  "changesId": "6c3de55886c1"
+  "changesId": "0179fd0c5f44"
 }

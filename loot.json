@@ -1,6 +1,6 @@
 {
   "source": "Song of Sundering Party Loot List",
-  "synced": "2026-12-29T03:40:24Z",
+  "synced": "2026-12-29T11:39:45Z",
   "coins": {
     "pp": 3,
     "gp": 1556,
@@ -297,6 +297,34 @@
       "value": null,
       "note": "",
       "cat": "cons"
+    },
+    {
+      "name": "Driftstone",
+      "qty": "94",
+      "value": null,
+      "note": "",
+      "cat": "goods"
+    },
+    {
+      "name": "Azure spellblast blue magistone",
+      "qty": "29",
+      "value": null,
+      "note": "",
+      "cat": "stone"
+    },
+    {
+      "name": "Pieces riftborn purple magistone",
+      "qty": "7",
+      "value": null,
+      "note": "",
+      "cat": "stone"
+    },
+    {
+      "name": "Bloodstone",
+      "qty": "24",
+      "value": null,
+      "note": "",
+      "cat": "stone"
     }
   ]
 }

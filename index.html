@@ -90,6 +90,13 @@ h2 small{font:13px "IBM Plex Mono",monospace;color:var(--faint)}
 .loot .mnote{display:none;font:14px/1.4 "IBM Plex Sans Condensed",sans-serif;color:var(--mute);margin-top:3px}
 @media (max-width:600px){.loot{min-width:0}.loot col.c1{width:58%}.loot col.c2{width:24%}.loot col.c3{width:18%}.loot col.c4,.loot th:nth-child(4),.loot td.nt{display:none}.loot .mnote{display:block}.loot td.n{font-size:16px}.purse .stat.total{grid-column:1/-1}}
 .loot col.c1{width:34%}.loot col.c2{width:13%}.loot col.c3{width:11%}
+.steps{list-style:none;padding:0;border-top:1px dashed var(--line);padding-top:8px;display:grid;gap:4px;font-size:14.5px}
+.steps li{display:flex;gap:8px;align-items:baseline;color:var(--mute)}
+.steps li::before{content:"";flex:none;width:10px;height:10px;border-radius:2px;border:1px solid var(--faint)}
+.steps li.on{color:var(--ink)}
+.steps li.on::before{background:var(--ember);border-color:var(--ember)}
+.steps li span{margin-left:auto;font:12px "IBM Plex Mono",monospace;color:var(--faint)}
+.stat .n.date{font-size:22px}
 .empty{color:var(--mute);padding:24px;border:1px dashed var(--line);border-radius:6px;text-align:center}
 .err{color:var(--s-failed)}
 [hidden]{display:none!important}
@@ -113,6 +120,7 @@ h2 small{font:13px "IBM Plex Mono",monospace;color:var(--faint)}
     <button role="tab" data-tab="done" aria-selected="false">Completed</button>
     <button role="tab" data-tab="factions" aria-selected="false">Factions</button>
     <button role="tab" data-tab="pursuits" aria-selected="false">Pursuits</button>
+    <button role="tab" data-tab="projects" aria-selected="false">Projects</button>
     <button role="tab" data-tab="maps" aria-selected="false">Maps</button>
     <button role="tab" data-tab="loot" aria-selected="false">Loot</button>
   </nav>
@@ -272,6 +280,47 @@ function renderLoot(v) {
     el("span", {}, `Synced ${new Date(L.synced).toLocaleString([], {dateStyle: "medium", timeStyle: "short"})}`)));
 }
 
+/* In-game dates: 30-day months of the Calendar of Harptos, with the festival days between them. */
+const YEAR = ["Hammer", "Midwinter", "Alturiak", "Ches", "Tarsakh", "Greengrass", "Mirtul", "Kythorn", "Flamerule", "Midsummer", "Eleasis", "Eleint", "Highharvestide", "Marpenoth", "Uktar", "Feast of the Moon", "Nightal"];
+const FESTS = ["Midwinter", "Greengrass", "Midsummer", "Highharvestide", "Feast of the Moon"];
+const monthLen = m => FESTS.includes(m) ? 1 : 30;
+function dayNum(c) {
+  const name = c.fest || c.month, i = YEAR.indexOf(name);
+  if (i < 0 || !c.year) return null;
+  return c.year * 365 + YEAR.slice(0, i).reduce((n, m) => n + monthLen(m), 0) + (FESTS.includes(name) ? 1 : c.day || 1);
+}
+function dayLabel(n, withYear) {
+  const year = Math.floor((n - 1) / 365);
+  let left = n - year * 365, i = 0;
+  while (left > monthLen(YEAR[i])) left -= monthLen(YEAR[i++]);
+  return (FESTS.includes(YEAR[i]) ? YEAR[i] : `${left} ${YEAR[i]}`) + (withYear ? ` ${year} DR` : "");
+}
+
+let P = null;
+function renderProjects(v) {
+  if (!P) return v.append(el("div", {class: "empty"}, "The project list couldn't be loaded. Try again shortly."));
+  const start = dayNum(P.started), now = dayNum(S.calendar), next = start + P.rollEveryDays * (P.rollsDone + 1);
+  const all = P.projects.flatMap(p => p.steps), wait = start - now;
+  const state = now == null ? "" : wait > 0 ? `Begins in ${wait} day${wait === 1 ? "" : "s"}` : `Day ${now - start + 1}`;
+  v.append(el("h2", {style: "margin-top:0"}, P.title), el("p", {class: "note"}, P.blurb),
+    el("div", {class: "stats", style: "margin:0 0 8px"},
+      ...[[dayLabel(start, true), "Start date"], [S.calendar.label, state ? `In-game date · ${state}` : "In-game date"],
+          [now != null && now >= next ? "Due now" : dayLabel(next), "Next progress roll"], [`${all.filter(s => s.done).length} of ${all.length}`, "Steps done"]]
+        .map(([n, l]) => el("div", {class: "stat"}, el("div", {class: "n date"}, n), el("div", {class: "l"}, l)))));
+  for (const [half, label] of [["research", "Research"], ["production", "Production"]]) {
+    const list = P.projects.filter(p => p.half === half);
+    if (!list.length) continue;
+    v.append(el("h2", {}, label, el("small", {}, String(list.length))), el("div", {class: "grid"}, list.map(p => {
+      const n = p.steps.filter(s => s.done).length, done = n === p.steps.length;
+      return el("article", {class: "q", style: `--sc:${sc(done ? "resolved" : "active")}`},
+        el("div", {class: "row"}, el("span", {class: "tag status"}, done ? "Complete" : wait > 0 ? "Not started" : "In progress"), el("span", {class: "tag"}, `${n} of ${p.steps.length} steps`)),
+        el("h3", {}, p.discipline), el("p", {}, p.goal),
+        el("ul", {class: "steps"}, p.steps.map(s => el("li", {class: s.done ? "on" : ""}, s.name, s.done ? el("span", {}, s.done) : null))),
+        el("div", {class: "foot"}, el("span", {}, `Lead: ${p.lead}`)));
+    })));
+  }
+}
+
 function render() {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
   const onMaps = tab === "maps";
@@ -279,9 +328,11 @@ function render() {
   document.getElementById("mapView").hidden = !onMaps;
   document.getElementById("filters").hidden = onMaps;
   if (onMaps) { history.replaceState(null, "", "#map=" + mapId); return renderMaps(); }
-  if (location.hash.startsWith("#map=")) history.replaceState(null, "", location.pathname);
+  if (tab === "projects") history.replaceState(null, "", "#projects");
+  else if (location.hash.startsWith("#map=") || location.hash === "#projects") history.replaceState(null, "", location.pathname);
   const v = document.getElementById("view");
   if (tab === "loot") { document.getElementById("filters").hidden = true; v.replaceChildren(); return renderLoot(v); }
+  if (tab === "projects") { document.getElementById("filters").hidden = true; v.replaceChildren(); return renderProjects(v); }
   renderFilters();
   v.replaceChildren();
   ({open: renderOpen, done: renderDone, factions: renderFactions, pursuits: renderPursuits})[tab](v);
@@ -289,7 +340,7 @@ function render() {
 
 function renderHeader() {
   const meta = document.getElementById("meta");
-  meta.replaceChildren(el("div", {}, el("b", {}, S.calendar.label)),
+  meta.replaceChildren(el("div", {}, "In-game date: ", el("b", {}, S.calendar.label)),
     el("div", {}, S.calendar.nextSession ? `Next: Session ${S.calendar.nextSession}` : ""));
   const count = s => S.quests.filter(q => s.includes(q.status)).length;
   document.getElementById("stats").replaceChildren(
@@ -309,8 +360,19 @@ async function loadLoot() {
     if (changed && S && tab === "loot") render();
   } catch (e) {}
 }
+async function loadProjects() {
+  try {
+    const r = await fetch("projects.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    const next = await r.json();
+    const changed = JSON.stringify(next) !== JSON.stringify(P);
+    P = next;
+    if (changed && S && tab === "projects") render();
+  } catch (e) {}
+}
 async function load() {
   loadLoot();
+  loadProjects();
   try {
     const r = await fetch("snapshot.json?t=" + Date.now(), {cache: "no-store"});
     if (!r.ok) throw new Error(r.status);
@@ -323,6 +385,7 @@ async function load() {
   }
 }
 if (location.hash.startsWith("#map=")) { const id = location.hash.slice(5); if (MAPS.some(m => m.id === id)) { mapId = id; tab = "maps"; } }
+if (location.hash === "#projects") tab = "projects";
 load();
 setInterval(load, 5 * 60 * 1000);
 </script>

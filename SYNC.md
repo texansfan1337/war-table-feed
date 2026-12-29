@@ -20,3 +20,12 @@ The Discord bot polls `snapshot.json` in this repo every 5 minutes. This is how 
 ## Loot
 
 The Loot tab reads `loot.json`. A GitHub Action (`.github/workflows/loot.yml`) runs every 15 minutes. It downloads the party loot Google Doc as text and rebuilds `loot.json` with `tools/build_loot.py`, committing only when something changed. The doc must stay shared as "Anyone with the link can view". Write one item per line. A line listing platinum/gold/silver/copper is the purse, and a heading line such as `Magic items:` puts the lines under it in that category. Without a heading, the parser sorts items by keyword. The Claude sync never touches `loot.json`. To sync right away, run the workflow from the repo's Actions tab ("Run workflow").
+
+## Projects
+
+The Projects tab reads `projects.json` (the Lithos Authority's ten projects). It is edited by hand and the snapshot sync never touches it.
+
+- `started` is the in-game start date (3 Flamerule 1487 DR). The page works out the day count from it and from the board's calendar in `snapshot.json`.
+- Progress is rolled every `rollEveryDays` days from the start: 13 Flamerule, 23 Flamerule, 2 Eleasis (Midsummer counts as a day). After each round of rolls, add 1 to `rollsDone`.
+- When a step is finished, set its `done` from `null` to the in-game date, such as `"13 Flamerule"`.
+- This file is public. Keep DCs, setbacks, payoffs and DM notes out of it.

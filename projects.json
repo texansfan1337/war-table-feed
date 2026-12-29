@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "title": "The Lithos Authority",
+  "blurb": "Ten projects, one for each discipline. Each has three steps.",
+  "started": {
+    "day": 3,
+    "month": "Flamerule",
+    "year": 1487
+  },
+  "rollEveryDays": 10,
+  "rollsDone": 0,
+  "projects": [
+    {
+      "id": "tempering",
+      "half": "research",
+      "discipline": "Elemental Tempering",
+      "goal": "Find out what causes elemental tempering and how to replicate it.",
+      "lead": "Aurum Pell-Jasso",
+      "steps": [
+        {
+          "name": "The cause",
+          "done": null
+        },
+        {
+          "name": "The recipe",
+          "done": null
+        },
+        {
+          "name": "On purpose",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "containment",
+      "half": "research",
+      "discipline": "Containment & Warding",
+      "goal": "Safely contain and dispose of elementally tempered Magistone, successes and failures alike.",
+      "lead": "Kessandra Vole",
+      "steps": [
+        {
+          "name": "Safe storage",
+          "done": null
+        },
+        {
+          "name": "Safe transport",
+          "done": null
+        },
+        {
+          "name": "Clean disposal",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "crystallography",
+      "half": "research",
+      "discipline": "Crystallography",
+      "goal": "Find superior and more efficient cuts of Magistone.",
+      "lead": "Amadou Sefu",
+      "steps": [
+        {
+          "name": "The drawings",
+          "done": null
+        },
+        {
+          "name": "The efficient cut",
+          "done": null
+        },
+        {
+          "name": "The superior cut",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "metrology",
+      "half": "research",
+      "discipline": "Metrology",
+      "goal": "Increase the sensitivity and detail of Magistone measuring devices.",
+      "lead": "Quillon Ashgrave",
+      "steps": [
+        {
+          "name": "Sensitivity",
+          "done": null
+        },
+        {
+          "name": "Detail",
+          "done": null
+        },
+        {
+          "name": "Living minds",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "half": "research",
+      "discipline": "Magistone Medicine",
+      "goal": "Study Magistone illnesses, work toward curing them, and understand green Magistone.",
+      "lead": "Sister Halcyon Reeve",
+      "steps": [
+        {
+          "name": "The sorting",
+          "done": null
+        },
+        {
+          "name": "The treatment",
+          "done": null
+        },
+        {
+          "name": "The green stone",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "geology",
+      "half": "research",
+      "discipline": "Field Geology",
+      "goal": "Bring more Magistone into the city and find new mines with rarer stone on ground freed from the Empire.",
+      "lead": "Ruadhan Moss",
+      "steps": [
+        {
+          "name": "The survey",
+          "done": null
+        },
+        {
+          "name": "The new claim",
+          "done": null
+        },
+        {
+          "name": "The rare seam",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "refining",
+      "half": "production",
+      "discipline": "Refining",
+      "goal": "Drastically reduce the grey slurry that refining produces, or find a way to repurpose it.",
+      "lead": "Ximena Duarte",
+      "steps": [
+        {
+          "name": "The count",
+          "done": null
+        },
+        {
+          "name": "The second run",
+          "done": null
+        },
+        {
+          "name": "The clean still",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "half": "production",
+      "discipline": "Core Engineering",
+      "goal": "Shrink the Governor and its related parts without losing quality or output.",
+      "lead": "Renata Falk",
+      "steps": [
+        {
+          "name": "The strip-down",
+          "done": null
+        },
+        {
+          "name": "Half size",
+          "done": null
+        },
+        {
+          "name": "Worn size",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "half": "production",
+      "discipline": "Frame Engineering",
+      "goal": "Find an alloy or rare material that keeps the Frame's strength and load limits and resists far more heat.",
+      "lead": "Clarimond Hayes",
+      "steps": [
+        {
+          "name": "The baseline",
+          "done": null
+        },
+        {
+          "name": "The candidate",
+          "done": null
+        },
+        {
+          "name": "The pour",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "half": "production",
+      "discipline": "Heat & Venting",
+      "goal": "Reuse the Frame's excess heat for weapons, shielding or mobility, and waste as little as possible.",
+      "lead": "Tobar Longstride",
+      "steps": [
+        {
+          "name": "The catch",
+          "done": null
+        },
+        {
+          "name": "The store",
+          "done": null
+        },
+        {
+          "name": "The release",
+          "done": null
+        }
+      ]
+    }
+  ]
+}

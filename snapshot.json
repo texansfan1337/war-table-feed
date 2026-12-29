@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T05:31:07Z",
+  "generated": "2026-12-29T08:07:00Z",
   "warTableUrl": "https://texansfan1337.github.io/war-table-feed/",
   "calendar": {
-    "label": "1 Flamerule 1487 DR (evening)",
+    "label": "2 Flamerule 1487 DR (night)",
     "year": 1487,
     "month": "Flamerule",
-    "day": 1,
+    "day": 2,
     "fest": null,
-    "nextSession": 35
+    "nextSession": 36
   },
   "regions": {
     "longsaddle": "Longsaddle & Griffon's Nest",
@@ -319,8 +319,8 @@
       ],
       "factions": [],
       "stakes": "The twins own the former Marrowgate Salon on Blacklake and plan to open a tavern and inn. Per Osric Tolliver: seven owners in nine years, 'a room that never feels empty', furnishings stay put.",
-      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal. 30 Kythorn: crown molding approved. Dance floor was refinished, not replaced; Gustav demanded new boards at cost from Varner's Woodworks. Sommelier candidates: Aurelien Dask (Beached Leviathan), Gerta Hollowell (Eastgate Groves). Stage manager candidates: Iolo Pentreath, Wesna Copperkettle. Per a former Moonstone Mask stagehand: Madame Doln has blacklisted Iolo and will act against anyone who hires him. Gustav plans to handle security hiring himself. 1 Flamerule: Lisbeth is negotiating Belnor Firemaw's contract. The Flagon will host interviews for Carver's facility alongside its talent search; date to be decided.",
-      "lastSession": 34
+      "lead": "27 Kythorn: first visit. Run-down; harp lounge, wet bar, hearth lounge, loft, patio with boat dock on Blacklake. Lisbeth is getting it into shape. Loan from the Bank of Neverwinter: 1,000 gp at 2% a year over 10 years, monthly payments from 1 Eleasis, made by Lisbeth. 28 Kythorn: Gustav invited Odessa Lark of the Silverleaf Apothecary to join as in-house apothecary. Her husband Mark died in the battle; she asked for time and said she could be interested. 29 Kythorn: tarot reader Nan Corvelle agreed to read at the grand opening (Gustav is offering 5 gp a night to all opening talent). She may lead a séance and will visit the salon. Hans told bard Peregrine Swale that Lisbeth will be in touch. A letter from Lisbeth arrived under the house seal. 30 Kythorn: crown molding approved. Dance floor was refinished, not replaced; Gustav demanded new boards at cost from Varner's Woodworks. Sommelier candidates: Aurelien Dask (Beached Leviathan), Gerta Hollowell (Eastgate Groves). Stage manager candidates: Iolo Pentreath, Wesna Copperkettle. Per a former Moonstone Mask stagehand: Madame Doln has blacklisted Iolo and will act against anyone who hires him. Gustav plans to handle security hiring himself. 1 Flamerule: Lisbeth closed Belnor Firemaw's contract. The Flagon will host interviews for Carver's facility alongside its talent search; date to be decided.",
+      "lastSession": 35
     },
     {
       "id": "crag-frame",
@@ -382,8 +382,8 @@
         "pale-lodge"
       ],
       "stakes": "Find the Pale Lodge's missing Pursuant near Norfinn Lake. Payment: one question, one true answer.",
-      "lead": "Per Virel, 27 Kythorn: the Lodge adherent is missing on Norland; villagers report effigies washing ashore and a god they don't know. Per Virel, the effigies are for the Pale Regent. On completion, Carver is introduced to a soul-splitting teacher. 1 Flamerule: Norland is the party's first stop in the Moonshaes.",
-      "lastSession": 34
+      "lead": "Per Virel, 27 Kythorn: the Lodge adherent is missing on Norland; villagers report effigies washing ashore and a god they don't know. Per Virel, the effigies are for the Pale Regent. On completion, Carver is introduced to a soul-splitting teacher. 1 Flamerule: Norland is the party's first stop in the Moonshaes. 2 Flamerule: the Herald asks for word as soon as the party learns what is happening at Grenholm. Heralds can be found in any city where they are needed.",
+      "lastSession": 35
     },
     {
       "id": "griffon-tithe",
@@ -406,7 +406,7 @@
       "id": "gull-rock",
       "title": "Gull Rock",
       "category": "request",
-      "status": "active",
+      "status": "resolved",
       "region": "neverwinter",
       "giver": "Lord Fennick Daunt",
       "owners": [
@@ -414,8 +414,8 @@
       ],
       "factions": [],
       "stakes": "Daunt inherited Gull Rock from his great-aunt, Lady Odile Daunt. The harbor court condemned it last year, and the city still taxes it quarterly. Per Daunt: creatures attack anyone trying to remove them, there are mists, and dockworkers hear screams. Locals call it the Grey Maiden of Gull Rock. Reward: the island for 1 gp once it is certified safe.",
-      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days. 30 Kythorn, per harbor gossip: howls and screams on full moons and foggy nights; dozens of sea creatures ashore, acting erratically, sometimes attacking; visitors feel watched; a gray maiden seen on the north side. Formerly cheap extended-stay lodging for journeymen. 1 Flamerule: six-seat boat rented for all of 2 Flamerule (5 sp, Neverwinter Excursion Company). No boatman.",
-      "lastSession": 34
+      "lead": "Jasper accepted, 26 Kythorn. The party holds a ring of 5 keys to the island's buildings. Daunt is staying at the Beached Leviathan. 27 Kythorn: Jasper put it to the party; agreed for after the blockade. 28 Kythorn: Jasper proposed it for the coming days; Varsen wants passage to Moray first. Undecided. The harbor stays closed for a few days. 30 Kythorn, per harbor gossip: howls and screams on full moons and foggy nights; dozens of sea creatures ashore, acting erratically, sometimes attacking; visitors feel watched; a gray maiden seen on the north side. Formerly cheap extended-stay lodging for journeymen. 1 Flamerule: six-seat boat rented for all of 2 Flamerule (5 sp, Neverwinter Excursion Company). No boatman. 2 Flamerule: found the remains of Tamsin Hale, 11, missing since 14 Mirtul 1485. Ambrose Kettering of Brightworks killed her when she saw him dumping slurry there. He confessed and is dead. Remains returned to her mother, Wenna Hale, at the Inner Harbor Fish Market; she offers dock information. The fog has lifted. Settled with Lord Daunt; the island is the party's.",
+      "lastSession": 35
     },
     {
       "id": "hans-amplifier",
@@ -590,8 +590,8 @@
       ],
       "factions": [],
       "stakes": "A facility to study elemental Magistone and build Radiant Frames. Funding: 1,500 gp grant.",
-      "lead": "Announced at the Proving, 1 Flamerule. No site yet. Applications go through Hans. Interviews at the Flaunty Flagon, date to be decided.",
-      "lastSession": 34
+      "lead": "Announced at the Proving, 1 Flamerule. Site: Gull Rock. Applications go through Hans. Interviews at the Flaunty Flagon, date to be decided. Ten specialists chosen, one per discipline (see Projects). Timothy has also joined.",
+      "lastSession": 35
     },
     {
       "id": "longsaddle-charter",
@@ -640,8 +640,8 @@
       ],
       "factions": [],
       "stakes": "A Magistone shipment from Griffon's Nest arrives on the 1st of every month.",
-      "lead": "The 1 Flamerule shipment has not been rolled yet. Next shipment: 1 Eleasis.",
-      "lastSession": 34
+      "lead": "Flamerule: 94 Driftstone, 29 Spellglass, 7 Riftborn, 24 Bloodshard, no Nullstone. Next shipment: 1 Eleasis.",
+      "lastSession": 35
     },
     {
       "id": "neriths-hold",
@@ -832,8 +832,8 @@
         "house-vaelcrest"
       ],
       "stakes": "Kael lent the party the Blackwake Concord. Crew and first mate not included.",
-      "lead": "Sails 4 Flamerule; about half a month to Norland, then Moray. Kael is asking the dockworkers for supplies at cost. Belnor Firemaw offered the first mate's post; answer due 2 Flamerule.",
-      "lastSession": 34
+      "lead": "Sails 4 Flamerule; about half a month to Norland, then Moray. Kael is asking the dockworkers for supplies at cost. Belnor Firemaw accepted, 2 Flamerule. He is at the Beached Leviathan and ready to sail on the 4th.",
+      "lastSession": 35
     },
     {
       "id": "pit-or-purse",
@@ -914,8 +914,8 @@
         "pale-lodge"
       ],
       "stakes": "Per the Lodge, false-god blight has settled on Neverwinter. Salt Fire reveals and tracks it. Use it in unusual places and report back.",
-      "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending). 1 Flamerule: a coal soaked in Salt Fire residue for a few days lets two users speak at a distance. Carver asked Ashhand for a steady supply within days.",
-      "lastSession": 34
+      "lead": "27 Kythorn: Huntmaster Virel met the party at the Rail; mote and Brightfire relic shown. Per Virel: the relic is an anchor, a map and a key; about 15 remain; 4–5 motes would reactivate it. Use Salt Fire in unusual places and report back. Handout: Of the Seven and the Eighth (pending). 1 Flamerule: a coal soaked in Salt Fire residue for a few days lets two users speak at a distance. Carver asked Ashhand for a steady supply within days. 2 Flamerule: used on Gull Rock; two trails led from Tamsin Hale's remains to the inn basement and the north shore. Success reported to the Herald. 1 of 3 charges left. Recipe: purified sea salt, powdered Magistone, quicklime, oil of brimroot. The party has 5 lb of sea salt.",
+      "lastSession": 35
     },
     {
       "id": "sea-worm",
@@ -1172,12 +1172,12 @@
       "kind": "magistone",
       "title": "Nullstone teleportation",
       "pickLabel": "",
-      "filled": 0,
+      "filled": 10,
       "total": 10,
       "needDays": 50,
-      "doneDays": 2,
+      "doneDays": 50,
       "untracked": false,
-      "status": "active",
+      "status": "complete",
       "teacher": "Huntmaster Virel (instruction)"
     },
     {
@@ -1251,6 +1251,20 @@
       "teacher": ""
     },
     {
+      "id": "hans-herbalism-kit",
+      "pc": "hans",
+      "kind": "training",
+      "title": "Herbalism kit",
+      "pickLabel": "Herbalism kit",
+      "filled": 1,
+      "total": 1,
+      "needDays": 5,
+      "doneDays": 5,
+      "untracked": true,
+      "status": "complete",
+      "teacher": ""
+    },
+    {
       "id": "hans-poisoners-kit",
       "pc": "hans",
       "kind": "training",
@@ -1262,7 +1276,7 @@
       "doneDays": 5,
       "untracked": true,
       "status": "complete",
-      "teacher": ""
+      "teacher": "Odessa Lark"
     },
     {
       "id": "jasper-animal-handling",
@@ -1405,9 +1419,18 @@
       "teacher": "Carver"
     }
   ],
-  "changesTitle": "Quest added",
+  "changesTitle": "After Session 35",
   "changes": [
-    "New: Magistone Shipment: Griffon's Nest (arrives on the 1st of each month; Flamerule's shipment still to be rolled)"
+    "Resolved: Gull Rock. The island is the party's",
+    "Passage to the Moonshaes: Belnor Firemaw signed on as first mate; sails 4 Flamerule",
+    "The Lithos Authority: ten specialists chosen; site is Gull Rock",
+    "Projects: Dr. Pavel Anselm leads Refining",
+    "Griffon's Nest shipment: 94 Driftstone, 29 Spellglass, 7 Riftborn, 24 Bloodshard",
+    "Salt Fire: used on Gull Rock; recipe known; 1 charge left",
+    "The Grenholm Contract: the Herald wants word from Grenholm",
+    "Carver completed Nullstone teleportation",
+    "Hans completed the Poisoner's kit",
+    "Date: 2 Flamerule 1487 DR"
   ],
-  "changesId": "0179fd0c5f44"
+  "changesId": "743fab392f02"
 }
